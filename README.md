@@ -1,14 +1,14 @@
 # Pocket Arcade
 
 <p>
-  <img width="32%" src="dist/covers/orbit-post.jpg" alt="A winged envelope over a ringed planet">
-  <img width="32%" src="dist/covers/pocket-press.jpg" alt="A swift with a morning paper">
-  <img width="32%" src="dist/covers/loop-garden.jpg" alt="A songbird in a musical garden">
+  <img width="32%" src="dist/covers/switchback-run.jpg" alt="A skier carving through fresh snow">
+  <img width="32%" src="dist/covers/the-thirteenth-room.jpg" alt="A little ghost at the window of a hotel">
+  <img width="32%" src="dist/covers/honeycomb-hills.jpg" alt="A bee above a summer meadow">
 </p>
 
-Six browser games and a music maker. [Download the whole collection](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract it and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
+Ten browser games and a music maker. [Download the whole collection](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract it and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
 
-Choose a category or press **/** to search. Click a cover to start. Use the hearts to build a list of favourites, then choose **Surprise me** to play a random title from the current selection. Select **Collection** or the game’s header logo to get back.
+Choose a category or press **/** to search. Type **new** to see the four latest games. Click a cover to start. Use the hearts to build a list of favourites, then choose **Surprise me** to play a random title from the current selection. Select **Collection** or the game’s header logo to get back.
 
 ## Browse the projects
 
@@ -16,12 +16,16 @@ Each project has a separate repository and test suite. Follow a project name for
 
 | Category | Project | What to try |
 | --- | --- | --- |
+| Arcade | [Switchback Run](https://github.com/FengyanWong/switchback-run) | Race through three slalom courses at different times of day. |
 | Arcade | [Orbit Post](https://github.com/FengyanWong/orbit-post) | Send interplanetary mail and collect a star on each of 12 routes. |
 | Puzzles | [Pocket Press](https://github.com/FengyanWong/pocket-press) | Swap the misplaced letters in a newspaper crossword. Try the daily edition. |
 | Puzzles | [Shadow Cabinet](https://github.com/FengyanWong/shadow-cabinet) | Assemble wooden shapes to match two silhouettes at once. |
 | Puzzles | [Tideglass](https://github.com/FengyanWong/tideglass) | Route a beam through mirrors and prisms to light every lighthouse. |
+| Mystery | [The Thirteenth Room](https://github.com/FengyanWong/the-thirteenth-room) | Compare guest reports to find a ghost at the Hôtel Belle Lune. |
 | Mystery | [Alibi Bureau](https://github.com/FengyanWong/alibi-bureau) | Use witness interviews and records from a radio station to prove an accusation. |
+| Strategy | [Honeycomb Hills](https://github.com/FengyanWong/honeycomb-hills) | Place flowers and hives to make the most honey in sixteen turns. |
 | Strategy | [Last Train Home](https://github.com/FengyanWong/last-train-home) | Hold or dispatch trains, then rewind to see who made their connection. |
+| Music | [Echo Aviary](https://github.com/FengyanWong/echo-aviary) | Repeat an eight-round birdsong from memory, or improvise in free play. |
 | Music | [Loop Garden](https://github.com/FengyanWong/loop-garden) | Plant a melody, layer percussion and export a seamless WAV file. |
 
 ## Find them on GitHub
@@ -40,4 +44,4 @@ The launcher ships with playable snapshots in [dist/games](dist/games). Each bun
 
 Run `node verify.cjs` with Node.js 18 or newer to verify the catalogue, artwork, local references, scripts and bundled files. No package installation is required.
 
-The launcher uses [DM Sans](dist/dm-sans-license.txt). The four illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.
+The launcher uses [DM Sans](dist/dm-sans-license.txt). The eight illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.

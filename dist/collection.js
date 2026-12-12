@@ -1,22 +1,46 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'switchback-run', title: 'Switchback Run', category: 'Arcade', kind: 'Ski racing',
+    description: 'Carve through the gates on three alpine courses.',
+    tags: 'snow mountain downhill skiing slalom sport speed race time trial',
+    cover: 'covers/switchback-run.jpg', recent: true, fresh: true
+  },
+  {
+    id: 'the-thirteenth-room', title: 'The Thirteenth Room', category: 'Mystery', kind: 'Deduction',
+    description: 'Find the ghost hiding in a grand hotel with thirteen rooms.',
+    tags: 'logic clues deduction hotel ghost spooky detective night daily',
+    cover: 'covers/the-thirteenth-room.jpg', recent: true, fresh: true
+  },
+  {
+    id: 'honeycomb-hills', title: 'Honeycomb Hills', category: 'Strategy', kind: 'Tile strategy',
+    description: 'Grow a meadow of flowers and give each hive a feast.',
+    tags: 'hex tiles bees flowers daily seed pollination board honey',
+    cover: 'covers/honeycomb-hills.jpg', recent: true, fresh: true
+  },
+  {
+    id: 'echo-aviary', title: 'Echo Aviary', category: 'Music', kind: 'Musical memory',
+    description: 'Listen to the birds and repeat their growing song.',
+    tags: 'memory sequence birds forest rhythm listen audio sound daily piano song music',
+    cover: 'covers/echo-aviary.jpg', fresh: true
+  },
+  {
     id: 'orbit-post', title: 'Orbit Post', category: 'Arcade', kind: 'Physics',
     description: 'Send a letter through the pull of nearby planets.',
     tags: 'space gravity stars mail delivery flight aim launch trajectory',
-    cover: 'covers/orbit-post.jpg', recent: true
+    cover: 'covers/orbit-post.jpg'
   },
   {
     id: 'pocket-press', title: 'Pocket Press', category: 'Puzzles', kind: 'Word puzzle',
     description: 'Swap letters to fix a scrambled morning crossword.',
     tags: 'words letters newspaper crossword type clues daily seed',
-    cover: 'covers/pocket-press.jpg', recent: true
+    cover: 'covers/pocket-press.jpg'
   },
   {
     id: 'loop-garden', title: 'Loop Garden', category: 'Music', kind: 'Music maker',
     description: 'Plant a flower for every note and grow a looping tune.',
     tags: 'plants rhythm beats melody song sequencer creative instrument audio sound',
-    cover: 'covers/loop-garden.jpg', recent: true
+    cover: 'covers/loop-garden.jpg'
   },
   {
     id: 'tideglass', title: 'Tideglass', category: 'Puzzles', kind: 'Logic puzzle',

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Thirteenth Room</title>
+<link rel="icon" href="ghost.svg">
+<link rel="stylesheet" href="hotel.css">
+<script defer src="mysteries.js"></script><script defer src="facade.js"></script><script defer src="game.js"></script>
+</head>
+<body>
+<header><div class="frame">
+  <h1><img src="ghost.svg" alt="">The Thirteenth Room</h1>
+  <nav><a hidden id="collection" href="../../index.html">Collection</a>
+    <button id="book">Nights</button><button id="daily">Daily</button>
+    <button id="help" aria-label="How to play">?</button>
+  </nav>
+</div></header>
+<main class="frame">
+  <div class="brief"><div class="label" id="number"></div><h2 id="title"></h2><p id="intro"></p></div>
+  <section class="view" aria-label="Hôtel Belle Lune">
+    <div id="hotel"></div>
+    <div id="desk">
+      <div id="detail" aria-live="polite"></div>
+      <div class="controls"><button id="mark" disabled>Rule out</button><button id="ring" class="primary" disabled>Ring bell</button></div>
+    </div>
+  </section>
+  <section class="notes">
+    <div class="bar"><h3>Night reports</h3><button id="hint">Hint</button></div>
+    <p>Find the one room that fits every report. Select it and ring the bell.</p>
+    <div id="reports"></div>
+    <div id="message" role="status"></div>
+  </section>
+</main>
+<footer class="frame"><button id="progress"></button><div id="stops"></div></footer>
+<dialog aria-labelledby="modalTitle"><div id="inside"><button id="close" aria-label="Close">×</button><img src="ghost.svg" alt=""><h2 id="modalTitle"></h2><div id="modalBody"></div></div></dialog>
+<script src="../../return.js"></script>
+</body>
+</html>

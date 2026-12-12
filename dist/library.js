@@ -51,6 +51,7 @@
     tile.innerHTML = '<a href="games/' + item.id + '/index.html" aria-label="Open ' + item.title + '">' +
       '<div class="art"><img src="' + item.cover + '" alt=""' +
       (item.id === 'last-train-home' ? ' style="object-position:75% 50%"' : '') + '></div>' +
+      (item.fresh ? '<span class="new-label">New</span>' : '') +
       '<div class="copy"><div class="type">' + icon(item.category) + item.kind + '</div>' +
       '<div class="name"><h2>' + item.title + '</h2><span class="play">' + icon('play') + '</span></div>' +
       '<p>' + item.description + '</p></div></a>' +
@@ -92,7 +93,7 @@
     const matches = collection.filter(item => {
       if (savedOnly && !favourites.has(item.id)) return false;
       const text = [item.title, item.description, item.category, item.kind, item.tags].join(' ').toLowerCase();
-      return query.every(term => text.includes(term));
+      return query.every(term => term === 'new' ? item.fresh : text.includes(term));
     });
     visible = matches.filter(item => category === 'All' || item.category === category);
     $('saved').setAttribute('aria-pressed', savedOnly);
@@ -113,7 +114,7 @@
       }
     } else {
       const row = document.createElement('div');
-      row.className = 'row results';
+      row.className = visible.length === 4 ? 'row archive' : 'row results';
       row.append(...visible.map(card));
       shelf.append(row);
     }

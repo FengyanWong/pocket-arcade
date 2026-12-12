@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf6e9">
+  <title>Echo Aviary</title>
+  <link rel="icon" type="image/svg+xml" href="bird.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="chorus.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <h1><img src="bird.svg" alt="">Echo Aviary</h1>
+      <nav>
+        <a id="collection" href="../../index.html" hidden>Collection</a>
+        <button id="sound" aria-pressed="true" aria-label="Sound"></button>
+        <button id="help" aria-label="How to play">?</button>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="tools">
+      <div class="modes" role="group" aria-label="Choose a mode">
+        <button id="song" aria-pressed="true">Chorus</button>
+        <button id="daily" aria-pressed="false">Daily</button>
+        <button id="free" aria-pressed="false">Free play</button>
+      </div>
+      <div class="stats">
+        <span id="round">Round <b>1 / 8</b></span>
+        <span id="best">Best <b>0 / 8</b></span>
+      </div>
+    </div>
+    <section class="stage" aria-label="The choir">
+      <div id="landscape" aria-hidden="true"></div>
+      <div id="perches"></div>
+      <div id="twig" aria-hidden="true"></div>
+    </section>
+    <section class="score">
+      <div class="prompt" aria-live="polite" aria-atomic="true">
+        <h2 id="title">Dawn chorus</h2>
+        <p id="instruction">Watch and listen, then repeat the birds’ song in order.</p>
+      </div>
+      <div id="notes" aria-hidden="true"></div>
+      <button id="action">Start chorus</button>
+    </section>
+    <footer>
+      <span id="foot">Tap a bird or press a key from 1 to 5.</span>
+      <div class="options">
+        <button id="slow" aria-pressed="false">Slow tempo</button>
+        <button id="fresh">New song</button>
+      </div>
+    </footer>
+  </main>
+  <dialog aria-labelledby="dialog-title"><div id="panel">
+    <h2 id="dialog-title">How to play</h2>
+    <p id="explain"></p>
+    <div class="buttons"><button id="confirm">Got it</button><button id="cancel">Cancel</button></div>
+  </div></dialog>
+<script src="../../return.js"></script>
+</body>
+</html>

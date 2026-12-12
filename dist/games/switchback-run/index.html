@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Switchback Run</title>
+  <meta name="theme-color" content="#eef4f7">
+  <meta name="description" content="Carve down three illustrated mountain courses in this downhill slalom time trial.">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="run.js" defer></script>
+  <script src="mountain.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="mark.svg" width="58" height="45" alt=""><h1>Switchback <em>Run</em></h1></div>
+    <nav>
+      <a id="collection" href="../../index.html" hidden>Collection</a>
+      <button id="courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3ZM9 3v15m6-12v15"/></svg>Courses</button>
+      <button id="guide" aria-label="How to ski"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 5 2.3Q12 12 12 14m0 3v.05"/></svg><span>How to ski</span></button>
+    </nav>
+  </header>
+  <main>
+    <section class="dashboard">
+      <div class="course"><div id="grade"></div><h2 id="title"></h2></div>
+      <dl>
+        <div><dt>Time</dt><dd id="timer">0:00.00</dd></div>
+        <div><dt>Gates</dt><dd id="gates"></dd></div>
+        <div><dt>Speed</dt><dd><span id="speed">0</span> <small>km/h</small></dd></div>
+        <div><dt>Best</dt><dd id="best"></dd></div>
+      </dl>
+    </section>
+    <div class="scene">
+      <canvas id="slope" aria-label="Slalom course. Steer between each pair of flags with A and D, the left and right arrow keys, or by dragging across the snow."></canvas>
+      <div id="notice" role="status" hidden></div>
+      <div class="progress"><div id="distance"></div></div>
+    </div>
+    <section class="controls">
+      <div class="instructions">
+        <strong id="goal">Ski between each pair of flags.</strong>
+        <p id="target"></p>
+      </div>
+      <div class="touch" hidden>
+        <button id="left">Left</button><button id="tuck">Tuck</button><button id="right">Right</button>
+      </div>
+      <button id="action" class="primary">Start run</button>
+    </section>
+  </main>
+  <footer>Steer with <kbd>A</kbd> <kbd>D</kbd> or drag on the snow. Hold <kbd>W</kbd> to tuck for more speed.</footer>
+  <dialog aria-labelledby="dialog-title">
+    <div class="sheet">
+      <button id="close" aria-label="Close">×</button>
+      <div id="body"></div>
+    </div>
+  </dialog>
+<script src="../../return.js"></script>
+</body>
+</html>

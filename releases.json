@@ -127,5 +127,70 @@
       "music.js": "71ef372d4f49bc7d6ec5b59a8f7004e1709860001703796c374329c253c29ccb",
       "style.css": "37f1571ab015be69b5531cf825b4596b71dda8267ea26bbd49354aa6a0defa4e"
     }
+  },
+  "switchback-run": {
+    "repository": "https://github.com/FengyanWong/switchback-run",
+    "commit": "59354cffad7c472073e81f9187a484c6fe115afd",
+    "bundledFiles": {
+      "assets/BarlowCondensed-Bold.ttf": "e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65",
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/barlowcondensed-license.txt": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "game.js": "9aac8bbff5d80dd7f7db0e1f4b4cb55a9436756cd96ff7732d004df38bb952c4",
+      "index.html": "5ff60a41b78215ea4c51037018c166c801b2b6dbe157d5879a74e12f7fc23139",
+      "mark.svg": "953e31f772f1979d7a47cfa0897e1994042724d116ca36baf4fe143897b7953a",
+      "mountain.js": "f1efb08764a6477b8eed465f574c5a76f2f9b5e010b0fa0d3c93786422c6e92b",
+      "run.js": "cb38ac87da66dda07b519dc3e51c619ed7206c4d0b5916f0186d32e4ebec8c27",
+      "style.css": "b409b6c6b6eaf051274de1e7a4a57686fd2afd80045f0592daf2e7750beee330"
+    }
+  },
+  "honeycomb-hills": {
+    "repository": "https://github.com/FengyanWong/honeycomb-hills",
+    "commit": "1ef9395271ba84b08c3578fb5be8f063178af484",
+    "bundledFiles": {
+      "art.js": "291f4e3c6ea1be9885272cfe0d93ee3cfa71abd2ea22577963d48d27483c8a36",
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "bee.svg": "e6fe49153301881010842dbf8e51eda1a9b17171f0b7c2ef9e8dbc5a3c97066e",
+      "country.svg": "ef1a998388e7551d09c5d5f7517b464e53e159c1d06c84a038e8aaca540cb06b",
+      "engine.js": "dd4bee374c8a573cb0e26a9bdd60365a403c6903e1e71486c2aca03e14f9d577",
+      "game.js": "8033025faa8008a48208c8dba99b221ef2f1be27175ad868d95f0e3baf591b5c",
+      "index.html": "185723a1b2b2f4186e31b8eb959a22f7573d2cd5649b38fd3e98a0b49d91b04c",
+      "style.css": "23915a54f2e88a55b17611290bff54c00c82d508085d8b7051c81e3d45a40eae"
+    }
+  },
+  "the-thirteenth-room": {
+    "repository": "https://github.com/FengyanWong/the-thirteenth-room",
+    "commit": "c725fb3540e71de14fe3854ca57cccd1b1184c72",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "facade.js": "e5ade62e5699c9c6e472328a7b647b993a7b51bbf2334b06f6c533d2a4fccd9e",
+      "game.js": "313ad8efe501114cc3e1f01575dd89ace5399fbabb839178804a46be7b73ce2e",
+      "ghost.svg": "3b399cf477538ae7bcfa2d722a45100922ce4fbfc5618a9006d0aaa9e7bdf499",
+      "hotel.css": "6e49a193b46caf044a60fbaa3a114377cc5c0eadba54fb4ce090d201deda056d",
+      "index.html": "4106a6c549925cd68fc210a7082b54ac3016fe55c47bd0bc6466f931adf42896",
+      "mysteries.js": "9c881af265cc4f12ca39b7bdb9e6427a4cda62099c5f0f3b41a97ed5a973e16f"
+    }
+  },
+  "echo-aviary": {
+    "repository": "https://github.com/FengyanWong/echo-aviary",
+    "commit": "c4d302c3de5796ee88fa52f9c378ba2266a78ff0",
+    "bundledFiles": {
+      "art.js": "c43e3bcea108e0746afda613788bb7c281fe98d24e46090cd778d3c8812eac66",
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "bird.svg": "496fcedc9549dd2a0f3f4189e1d5a58e7bb0d268c128f95266853ee7dad52b2c",
+      "chorus.js": "b2286362573374dfbf02b2f881a0f6702708f74d6296a29f7fdba30de7a94b90",
+      "game.js": "f6c2dfe246fcea4ccb8b10cf7bb548a1e77157148d1dd518dc82d0eb27557705",
+      "index.html": "9de171110dc4976b6c6e02b0b82772782af53fad619e276078f8985a62415f65",
+      "style.css": "fdf2d3cfee345f8015932a335aa392b77c62e0f0b7bb8469e99eb6abf2939976"
+    }
   }
 }

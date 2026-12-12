@@ -909,3 +909,23 @@ dialog::backdrop {
     animation: none !important
   }
 }
+
+.new-label {
+  position: absolute;
+  top: 15px;
+  left: 14px;
+  padding: 3px 11px;
+  border: 1.75px solid var(--ink);
+  box-shadow: 1px 2px var(--ink);
+  border-radius: 9px;
+  background: var(--gold);
+  font-size: .8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+@media (min-width: 841px) and (max-width: 1090px) {
+  .latest .name h2 {font-size: 1.3rem}
+  .latest .play {width: 30px; height: 30px}
+}

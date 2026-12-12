@@ -25,7 +25,8 @@ function walk(dir) {
   });
 }
 
-assert.equal(games.length, 7);
+assert.equal(games.length, 11);
+assert.equal(games.filter(game => game.fresh).length, 4);
 assert.equal(new Set(games.map(g => g.title)).size, games.length);
 assert.deepEqual(games.map(g => g.id).sort(), Object.keys(releases).sort());
 assert.deepEqual([...new Set(games.map(g => g.category))].sort(),
