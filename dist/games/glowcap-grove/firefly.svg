@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>Golden firefly</title>
+  <defs>
+    <radialGradient id="lamp" cx=".34" cy=".53" r=".67">
+      <stop stop-color="#fffef0"/>
+      <stop offset=".43" stop-color="#fff78b"/>
+      <stop offset=".77" stop-color="#ffd34a"/>
+      <stop offset="1" stop-color="#ef881f"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".4" y2="1">
+      <stop stop-color="#effffb"/>
+      <stop offset=".52" stop-color="#9bf2ea"/>
+      <stop offset="1" stop-color="#4cc2ce"/>
+    </linearGradient>
+    <linearGradient id="hood" x2=".25" y2=".93">
+      <stop stop-color="#33556f"/>
+      <stop offset="1" stop-color="#14243e"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#10203b" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Iridescent hind wings -->
+    <g fill="url(#glass)" stroke-width="4">
+      <path d="M58 65C40 50 32 26 40 11c4-8 14-8 20-1 11 12 7 39-2 55Z"/>
+      <path d="M60 62C38 69 11 57 6 40 1 24 15 16 30 23c14 6 26 23 30 39Z"/>
+    </g>
+    <g fill="none">
+      <path d="M56 56Q45 39 23 33m16 8-17 2M58 55q-7-22-6-35m2 16 6-10" stroke="#469eae" stroke-width="2"/>
+      <path d="M45 21q2-9 9-8M13 36q0-10 12-7" stroke="#fff" stroke-width="4"/>
+      <!-- Curled antennae -->
+      <path d="M76 40C66 18 74 9 82 12c6 2 4 10-1 9m13 22c1-21 15-24 19-17 2 5-2 10-6 7" stroke-width="4.5"/>
+      <path d="M72 27q-2-13 7-14m19 17q3-6 9-6" stroke="#668099" stroke-width="1.6"/>
+    </g>
+    <g fill="#ffbe3f" stroke-width="2">
+      <circle cx="81" cy="21" r="3.8"/>
+      <circle cx="107" cy="33" r="3.8"/>
+    </g>
+    <!-- Feet peek out below the lantern -->
+    <path d="M68 87q8 8 15 6M58 98q4 8 11 9m9-29q8 5 14 2" fill="none" stroke-width="6"/>
+    <g fill="#304e64" stroke-width="2.5">
+      <circle cx="83" cy="93" r="3.4"/>
+      <circle cx="69" cy="107" r="3.4"/>
+      <circle cx="92" cy="80" r="3.4"/>
+    </g>
+    <!-- Warm lantern and collar -->
+    <path d="M20 103C8 91 14 67 34 55c17-11 36-6 44 8 9 17-1 37-18 45-14 7-30 6-40-5Z" fill="url(#lamp)" stroke-width="4.6"/>
+    <path d="M37 54q30 2 38 35l4-9C85 58 60 40 37 54Z" fill="#21344c" stroke-width="3"/>
+    <path d="M48 51q20 4 29 24" stroke="#ffb332" stroke-width="5" fill="none"/>
+    <path d="M25 94q-5-15 11-26m-7 32 2 1" stroke="#fffee4" stroke-width="5.5" fill="none"/>
+    <path d="M52 99q12-5 15-17" stroke="#fff096" stroke-width="3" fill="none"/>
+    <path d="M40 73q1 8 8 8-7 1-8 9-1-8-8-9 7-1 8-8" fill="#fff" stroke="none"/>
+    <!-- Face -->
+    <g transform="rotate(-12 84 55)">
+      <path d="M58 54C58 39 71 31 85 32s25 10 25 25c0 12-12 20-26 19-16 0-26-8-26-22Z" fill="url(#hood)" stroke-width="4.4"/>
+      <path d="M66 47q5-10 17-10" fill="none" stroke="#6089a1" stroke-width="3"/>
+      <g fill="#fffce7" stroke="none">
+        <ellipse cx="77" cy="54" rx="4.3" ry="5.9"/>
+        <ellipse cx="98" cy="54" rx="4.3" ry="5.9"/>
+      </g>
+      <path d="M83 62q4 6 9 0" stroke="#fff7cb" fill="none" stroke-width="2.6"/>
+      <g fill="#ff997c" stroke="none">
+        <ellipse cx="71" cy="62" rx="4.7" ry="2.8"/>
+        <ellipse cx="103" cy="62" rx="4.3" ry="2.8"/>
+      </g>
+    </g>
+  </g>
+</svg>

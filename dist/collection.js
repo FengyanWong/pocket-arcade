@@ -1,6 +1,12 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'glowcap-grove', title: 'Glowcap Grove', category: 'Puzzles', kind: 'Path puzzle',
+    description: 'Light each mushroom once on the way to the moonflower.',
+    tags: 'firefly mushrooms forest glowing trail route draw line grid logic night 18 trails daily',
+    cover: 'covers/glowcap-grove.jpg', fresh: true
+  },
+  {
     id: 'pearl-drift', title: 'Pearl Drift', category: 'Strategy', kind: 'Push your luck',
     description: 'Dive for treasure. Surface before you meet the same creature twice.',
     tags: 'diving sonar ocean underwater submarine treasure pearls daily sea reef shell crab eel jellyfish risk',
@@ -22,7 +28,7 @@ const collection = [
     id: 'the-thirteenth-room', title: 'The Thirteenth Room', category: 'Mystery', kind: 'Deduction',
     description: 'Find the ghost hiding in a grand hotel with thirteen rooms.',
     tags: 'logic clues deduction hotel ghost spooky detective night daily',
-    cover: 'covers/the-thirteenth-room.jpg', fresh: true
+    cover: 'covers/the-thirteenth-room.jpg'
   },
   {
     id: 'honeycomb-hills', title: 'Honeycomb Hills', category: 'Strategy', kind: 'Tile strategy',

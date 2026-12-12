@@ -1,13 +1,13 @@
 # Pocket Arcade
 
 <p>
+  <img width="24%" src="dist/covers/glowcap-grove.jpg" alt="A firefly lighting a trail through a grove of mushrooms">
   <img width="24%" src="dist/covers/pearl-drift.jpg" alt="A yellow submarine lighting up a pearl on a coral reef">
   <img width="24%" src="dist/covers/bento-bay.jpg" alt="A ginger cat showing off a bento by the ferry pier">
   <img width="24%" src="dist/covers/switchback-run.jpg" alt="A skier carving through fresh snow">
-  <img width="24%" src="dist/covers/the-thirteenth-room.jpg" alt="A little ghost at the window of a hotel">
 </p>
 
-Twelve browser games and a music maker. [Download all 13 titles](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract the archive and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
+Thirteen browser games and a music maker. [Download all 14 titles](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract the archive and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
 
 Choose a category or press **/** to search. Type **new** to see the four latest games. Click a cover to start. Use the hearts to build a list of favourites, then choose **Surprise me** to play a random title from the current selection. Select **Collection** or the game’s header logo to get back.
 
@@ -20,6 +20,7 @@ Each project has a separate repository and test suite. Follow a project name for
 | Arcade | [Bento Bay](https://github.com/FengyanWong/bento-bay) | Match the pictures to pack eight bento orders for animal commuters. Play at your own pace or try the timed daily ferry rush. |
 | Arcade | [Switchback Run](https://github.com/FengyanWong/switchback-run) | Race through three slalom courses at different times of day. |
 | Arcade | [Orbit Post](https://github.com/FengyanWong/orbit-post) | Send interplanetary mail and collect a star on each of 12 routes. |
+| Puzzles | [Glowcap Grove](https://github.com/FengyanWong/glowcap-grove) | Guide a firefly over each mushroom exactly once and finish at the moonflower. Try 18 trails and a daily puzzle. |
 | Puzzles | [Pocket Press](https://github.com/FengyanWong/pocket-press) | Swap the misplaced letters in a newspaper crossword. Try the daily edition. |
 | Puzzles | [Shadow Cabinet](https://github.com/FengyanWong/shadow-cabinet) | Assemble wooden shapes to match two silhouettes at once. |
 | Puzzles | [Tideglass](https://github.com/FengyanWong/tideglass) | Route a beam through mirrors and prisms to light every lighthouse. |
@@ -47,4 +48,4 @@ The launcher ships with playable snapshots in [dist/games](dist/games). Each bun
 
 Run `node verify.cjs` with Node.js 18 or newer to verify the catalogue, artwork, local references, scripts and bundled files. No package installation is required.
 
-The launcher uses [DM Sans](dist/dm-sans-license.txt). The ten illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.
+The launcher uses [DM Sans](dist/dm-sans-license.txt). The eleven illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.

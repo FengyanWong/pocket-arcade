@@ -227,5 +227,24 @@
       "style.css": "0952e1cbf32ce56df143e5bf413e0204e3b9dedfdebed84409341b219d0dbed9",
       "sub.svg": "40b2ef72f1b3339acd7644c9455d0b7b88098cd81063b9b1a6dd2d1f37816a6f"
     }
+  },
+  "glowcap-grove": {
+    "repository": "https://github.com/FengyanWong/glowcap-grove",
+    "commit": "5744dccc4f7c8521e7f96f6af5c9bf8f93346583",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "cap.svg": "d22de6b7d57caf284bdc355bd574a6c39a1da30954f467297ecc67f721e34d9a",
+      "engine.js": "e4e4fa7100cde2c9ba1181329ee5d6190f68cfa706a0480d850df20072726967",
+      "firefly.svg": "7ec72b6bd9cd863925001b1fdad7ffdc16a6bcc456b99c32d055af5cb9c70b06",
+      "flower.svg": "e26d8b56fcd4950f5993f0eeeefe3c68e33959b6016e0c8fd45978e0b94f29d0",
+      "forest.svg": "200ddee6e15a6229d32728a2f883083af9ef265767fc250afca5ca5e01d10428",
+      "game.js": "cfc4d490b80abadb96199b1cfaceee9f5e1e941a84242d9a9780b12ad27892fd",
+      "index.html": "387904cd622bcfeea389dc6dd48b0922b0162b5644d94d82737ba4a48153a015",
+      "lit.svg": "96754402b98af2f591968cca06988601b1f8ca69d4600b74a4f56af288fc02e3",
+      "style.css": "81979170234ea72fa7a24e2513d905057ca67081643b0dba2f241dc3ab1926ca"
+    }
   }
 }

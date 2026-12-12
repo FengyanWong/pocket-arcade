@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111835">
+  <title>Glowcap Grove · A firefly puzzle</title>
+  <link rel="icon" href="firefly.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <header>
+    <h1><img src="firefly.svg" alt="">Glowcap Grove</h1>
+    <nav>
+      <a href="../../index.html" id="collection">Collection</a>
+      <button id="map"><span data-icon="map"></span>Trails</button>
+      <button id="sound" aria-label="Sound" aria-pressed="false"></button>
+      <button id="help" aria-label="How to play">?</button>
+    </nav>
+  </header>
+  <main>
+    <section class="frame" aria-label="Firefly puzzle">
+      <div id="board" role="group" aria-label="Mushroom trail">
+        <svg id="ways" aria-hidden="true"></svg>
+        <div id="tiles"></div>
+      </div>
+    </section>
+    <section class="info" aria-label="Trail information">
+      <div class="heading">
+        <div id="chapter"></div>
+        <h2 id="title"></h2>
+      </div>
+      <div class="progress">
+        <div class="count"><img src="lit.svg" alt=""> Caps lit <strong id="count"></strong></div>
+        <div class="meter"><div id="glow"></div></div>
+      </div>
+      <div class="guide">
+        <p id="objective">Light every mushroom once. Finish at the white moonflower.</p>
+        <div id="special"></div>
+      </div>
+      <div class="tools">
+        <button id="undo"><span data-icon="undo"></span>Undo</button>
+        <button id="reset"><span data-icon="reset"></span>Restart</button>
+        <button id="hint"><span data-icon="hint"></span>Hint</button>
+      </div>
+      <div id="message" role="status" aria-live="polite"></div>
+      <button id="daily"><span data-icon="moon"></span><span id="dailyLabel">Daily trail</span><span data-icon="right"></span></button>
+    </section>
+  </main>
+  <dialog aria-labelledby="panelTitle"><div id="panel"></div></dialog>
+<script src="../../return.js"></script>
+</body>
+</html>

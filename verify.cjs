@@ -25,11 +25,15 @@ function walk(dir) {
   });
 }
 
-assert.equal(games.length, 13);
-assert.equal(games[0].id, 'pearl-drift');
+assert.equal(games.length, 14);
+assert.equal(games[0].id, 'glowcap-grove');
 assert.deepEqual(games.filter(game => game.fresh), games.slice(0, 4));
 assert.equal(games.filter(game => game.kind === 'Music maker').length, 1);
-assert.equal(games.filter(game => game.cover.startsWith('covers/')).length, 10);
+assert.equal(games.filter(game => game.cover.startsWith('covers/')).length, 11);
+const readme = fs.readFileSync(path.join(__dirname, 'README.md'), 'utf8');
+assert(readme.includes('Download all ' + games.length + ' titles'));
+assert.deepEqual(Array.from(readme.matchAll(/<img [^>]*src="dist\/([^"]+)"/g), match => match[1]),
+  games.filter(game => game.fresh).map(game => game.cover), 'README covers should match the latest releases');
 assert.equal(new Set(games.map(g => g.title)).size, games.length);
 assert.deepEqual(games.map(g => g.id).sort(), Object.keys(releases).sort());
 assert.deepEqual([...new Set(games.map(g => g.category))].sort(),
@@ -44,6 +48,7 @@ for (const game of games) {
   const dir = path.join(root, 'games', id);
   const release = releases[id];
   assert.equal(release.repository, 'https://github.com/FengyanWong/' + id);
+  assert(readme.includes('[' + title + '](' + release.repository + ')'), 'Missing README link for ' + title);
   assert.match(release.commit, /^[0-9a-f]{40}$/);
   const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   assert(html.includes('href="../../index.html"') && html.includes('src="../../return.js"'));

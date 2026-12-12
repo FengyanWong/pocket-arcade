@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120" width="120" height="120">
+  <title>Moonflower in bloom</title>
+  <defs>
+    <linearGradient id="petal" x2=".2" y2="1">
+      <stop stop-color="#fffde2"/>
+      <stop offset=".42" stop-color="#fffdf5"/>
+      <stop offset=".78" stop-color="#e1dbff"/>
+      <stop offset="1" stop-color="#b3a0e5"/>
+    </linearGradient>
+    <radialGradient id="pollen" cx=".33" cy=".3" r=".73">
+      <stop stop-color="#fff6a2"/>
+      <stop offset=".5" stop-color="#ffda4d"/>
+      <stop offset="1" stop-color="#f48b2c"/>
+    </radialGradient>
+    <g id="sepal">
+      <path d="M50 49Q22 50 26 13q27 4 29 32Z" fill="#278e84" stroke="#112b45" stroke-width="3.7"/>
+      <path d="M29 17q4 14 20 25-1-17-20-25Z" fill="#60dbb1"/>
+      <path d="M28 16q8 14 22 27" stroke="#145b66" stroke-width="2.1" fill="none"/>
+    </g>
+    <g id="lobe">
+      <path d="M60 60C50 51 35 39 38 25 40 14 54 10 60 4c6 6 20 10 22 21 3 14-12 26-22 35Z" fill="url(#petal)" stroke="#172947" stroke-width="3.7"/>
+      <path d="M60 57C52 48 39 37 40 27q2-9 10-13c-3 5-5 13-1 21q5 11 11 22Z" fill="#d2caf9"/>
+      <path d="M60 56q10-26 6-35 8 9-1 25Z" fill="#fff"/>
+      <path d="M60 52q-6-9-6-21m8 19q5-6 8-13" stroke="#b9a6e4" stroke-width="1.8" fill="none"/>
+      <path d="M49 24q1-5 9-9" fill="none" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g id="stamens">
+      <path d="M60 49V38m4 12 6-9" stroke="#b76530" stroke-width="2" fill="none"/>
+      <circle cx="60" cy="38" r="3.2" fill="#ffbd39" stroke="#d58633" stroke-width="1.1"/>
+      <circle cx="70" cy="41" r="2.3" fill="#ffcf43"/>
+    </g>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#sepal"/>
+    <use xlink:href="#sepal" transform="rotate(72 60 60)"/>
+    <use xlink:href="#sepal" transform="rotate(144 60 60)"/>
+    <use xlink:href="#sepal" transform="rotate(216 60 60)"/>
+    <use xlink:href="#sepal" transform="rotate(288 60 60)"/>
+    <use xlink:href="#lobe" transform="rotate(144 60 60)"/>
+    <use xlink:href="#lobe" transform="rotate(216 60 60)"/>
+    <use xlink:href="#lobe" transform="rotate(72 60 60)"/>
+    <use xlink:href="#lobe" transform="rotate(288 60 60)"/>
+    <use xlink:href="#lobe"/>
+    <circle cx="60" cy="60" r="18" fill="#ffe2a8"/>
+    <use xlink:href="#stamens"/>
+    <use xlink:href="#stamens" transform="rotate(72 60 60)"/>
+    <use xlink:href="#stamens" transform="rotate(144 60 60)"/>
+    <use xlink:href="#stamens" transform="rotate(216 60 60)"/>
+    <use xlink:href="#stamens" transform="rotate(288 60 60)"/>
+    <circle cx="60" cy="60" r="14.8" fill="url(#pollen)" stroke="#512f4e" stroke-width="3.5"/>
+    <path d="M52 58q1-5 6-6" stroke="#fff9c3" stroke-width="3.5" fill="none"/>
+    <g fill="#d4762b">
+      <circle cx="67" cy="61" r="1.8"/><circle cx="61" cy="66" r="1.8"/><circle cx="54" cy="65" r="1.4"/>
+    </g>
+  </g>
+</svg>
