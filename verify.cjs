@@ -25,11 +25,11 @@ function walk(dir) {
   });
 }
 
-assert.equal(games.length, 12);
-assert.equal(games[0].id, 'bento-bay');
+assert.equal(games.length, 13);
+assert.equal(games[0].id, 'pearl-drift');
 assert.deepEqual(games.filter(game => game.fresh), games.slice(0, 4));
 assert.equal(games.filter(game => game.kind === 'Music maker').length, 1);
-assert.equal(games.filter(game => game.cover.startsWith('covers/')).length, 9);
+assert.equal(games.filter(game => game.cover.startsWith('covers/')).length, 10);
 assert.equal(new Set(games.map(g => g.title)).size, games.length);
 assert.deepEqual(games.map(g => g.id).sort(), Object.keys(releases).sort());
 assert.deepEqual([...new Set(games.map(g => g.category))].sort(),

@@ -1,13 +1,13 @@
 # Pocket Arcade
 
 <p>
+  <img width="24%" src="dist/covers/pearl-drift.jpg" alt="A yellow submarine lighting up a pearl on a coral reef">
   <img width="24%" src="dist/covers/bento-bay.jpg" alt="A ginger cat showing off a bento by the ferry pier">
   <img width="24%" src="dist/covers/switchback-run.jpg" alt="A skier carving through fresh snow">
   <img width="24%" src="dist/covers/the-thirteenth-room.jpg" alt="A little ghost at the window of a hotel">
-  <img width="24%" src="dist/covers/honeycomb-hills.jpg" alt="A bee above a summer meadow">
 </p>
 
-Eleven browser games and a music maker. [Download all 12 titles](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract the archive and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
+Twelve browser games and a music maker. [Download all 13 titles](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract the archive and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
 
 Choose a category or press **/** to search. Type **new** to see the four latest games. Click a cover to start. Use the hearts to build a list of favourites, then choose **Surprise me** to play a random title from the current selection. Select **Collection** or the game’s header logo to get back.
 
@@ -25,6 +25,7 @@ Each project has a separate repository and test suite. Follow a project name for
 | Puzzles | [Tideglass](https://github.com/FengyanWong/tideglass) | Route a beam through mirrors and prisms to light every lighthouse. |
 | Mystery | [The Thirteenth Room](https://github.com/FengyanWong/the-thirteenth-room) | Compare guest reports to find a ghost at the Hôtel Belle Lune. |
 | Mystery | [Alibi Bureau](https://github.com/FengyanWong/alibi-bureau) | Use witness interviews and records from a radio station to prove an accusation. |
+| Strategy | [Pearl Drift](https://github.com/FengyanWong/pearl-drift) | Go deeper for double treasure or surface before the same creature appears twice. You get one sonar scan on each of three dives. |
 | Strategy | [Honeycomb Hills](https://github.com/FengyanWong/honeycomb-hills) | Place flowers and hives to make the most honey in sixteen turns. |
 | Strategy | [Last Train Home](https://github.com/FengyanWong/last-train-home) | Hold or dispatch trains, then rewind to see who made their connection. |
 | Music | [Echo Aviary](https://github.com/FengyanWong/echo-aviary) | Repeat an eight-round birdsong from memory, or improvise in free play. |
@@ -46,4 +47,4 @@ The launcher ships with playable snapshots in [dist/games](dist/games). Each bun
 
 Run `node verify.cjs` with Node.js 18 or newer to verify the catalogue, artwork, local references, scripts and bundled files. No package installation is required.
 
-The launcher uses [DM Sans](dist/dm-sans-license.txt). The nine illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.
+The launcher uses [DM Sans](dist/dm-sans-license.txt). The ten illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.

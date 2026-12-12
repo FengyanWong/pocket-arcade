@@ -1,6 +1,12 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'pearl-drift', title: 'Pearl Drift', category: 'Strategy', kind: 'Push your luck',
+    description: 'Dive for treasure. Surface before you meet the same creature twice.',
+    tags: 'diving sonar ocean underwater submarine treasure pearls daily sea reef shell crab eel jellyfish risk',
+    cover: 'covers/pearl-drift.jpg', fresh: true
+  },
+  {
     id: 'bento-bay', title: 'Bento Bay', category: 'Arcade', kind: 'Time management',
     description: 'Pack eight lunches for animal commuters at the ferry pier.',
     tags: 'food cooking kitchen orders lunchbox match pictures seaside ferry rush casual timed daily',
@@ -22,7 +28,7 @@ const collection = [
     id: 'honeycomb-hills', title: 'Honeycomb Hills', category: 'Strategy', kind: 'Tile strategy',
     description: 'Grow a meadow of flowers and give each hive a feast.',
     tags: 'hex tiles bees flowers daily seed pollination board honey',
-    cover: 'covers/honeycomb-hills.jpg', fresh: true
+    cover: 'covers/honeycomb-hills.jpg'
   },
   {
     id: 'echo-aviary', title: 'Echo Aviary', category: 'Music', kind: 'Musical memory',

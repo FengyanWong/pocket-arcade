@@ -210,5 +210,22 @@
       "mark.svg": "82b810904ccf96cf205adbd2d6d536d11fc323c46423bf2d41d69cb3bcd629c8",
       "style.css": "78affaab5d329c3bff46952acaae6aa50bb2d38b09dae8526b98bb328e013e26"
     }
+  },
+  "pearl-drift": {
+    "repository": "https://github.com/FengyanWong/pearl-drift",
+    "commit": "5a0c8914d306c6a4335f2b5345b23daab23520f8",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "engine.js": "2d660374af9e21dad7bc76e1da385e5c57de0b95d0c945743ea6c5d7074d324a",
+      "finds.js": "c9b359ec2e8de7c9f437201b70bfc061393971a12f8e7fd2fe1d64cf4cb1a34c",
+      "game.js": "54fa346f37d89e95415a3e08115d29febac65765d9507121d3022dd679b5cc11",
+      "index.html": "8166bdb1815031db8e8b254e87f71570c917f7e62d8f04c29fe3aff9e1f09b1b",
+      "reef.svg": "13f2015e15ab7cfdc89f5992531c92dff6face4565e1cfc84273753b48820b93",
+      "style.css": "0952e1cbf32ce56df143e5bf413e0204e3b9dedfdebed84409341b219d0dbed9",
+      "sub.svg": "40b2ef72f1b3339acd7644c9455d0b7b88098cd81063b9b1a6dd2d1f37816a6f"
+    }
   }
 }
