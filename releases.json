@@ -246,5 +246,25 @@
       "lit.svg": "96754402b98af2f591968cca06988601b1f8ca69d4600b74a4f56af288fc02e3",
       "style.css": "81979170234ea72fa7a24e2513d905057ca67081643b0dba2f241dc3ab1926ca"
     }
+  },
+  "puffin-putt": {
+    "repository": "https://github.com/FengyanWong/puffin-putt",
+    "commit": "4dd2d7c9648fda8f0b5a173a3c18a37e4675c30b",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "course.js": "ec51e855d40dab146a817a4453eec1a040018022f39aed783a04aed582f18404",
+      "feather.svg": "aa283409014c19cfeeaa1b7f30f273110c649cc9d9e0ed511ebc592b54ab28ec",
+      "game.js": "b0e56fe3465c6a0dd9649b958c9f3aeeb2f1bb768bf5fd98619fa0091fea027d",
+      "golf.js": "9af88d7e6bcd3776aeda8b85e969f09cdbe8ad35937086c742a020036a0be8cc",
+      "index.html": "689630357a34e55b158bc23e95c57c84f891af8076184e19c3ae057457ca988d",
+      "lighthouse.svg": "0fcb134ac9267d76f42b362ba06166694ee5ab1d24392ea3f2e45c931f277f77",
+      "puffin.svg": "6e4e0f70116f9e3f1bb1f9a5443fc2bb54c2502a1e3f215e4dc98f66a181dc11",
+      "rocks.svg": "08e7469dd9daf6b599c7e6dea5de227760351126d2fdad96cddea16a871f32c1",
+      "sea.svg": "0de34bfc1c91f9072ead8332f345b3f99001f8a3525a93c17acfcc8434ab18fa",
+      "style.css": "c3bd6e7db81c4e4499784ae089164f135e066717bc9bca5693f47e4a5546175c"
+    }
   }
 }

@@ -1,6 +1,12 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'puffin-putt', title: 'Puffin Putt', category: 'Arcade', kind: 'Mini golf',
+    description: 'Bank shots and collect golden feathers on nine coastal holes.',
+    tags: 'golf mini-golf minigolf putting ball par birdie hole-in-one course island coast seaside lighthouse puffin birds sport physics ricochet bank shots 9',
+    cover: 'covers/puffin-putt.jpg', fresh: true
+  },
+  {
     id: 'glowcap-grove', title: 'Glowcap Grove', category: 'Puzzles', kind: 'Path puzzle',
     description: 'Light each mushroom once on the way to the moonflower.',
     tags: 'firefly mushrooms forest glowing trail route draw line grid logic night 18 trails daily',
@@ -22,7 +28,7 @@ const collection = [
     id: 'switchback-run', title: 'Switchback Run', category: 'Arcade', kind: 'Ski racing',
     description: 'Carve through the gates on three alpine courses.',
     tags: 'snow mountain downhill skiing slalom sport speed race time trial',
-    cover: 'covers/switchback-run.jpg', fresh: true
+    cover: 'covers/switchback-run.jpg'
   },
   {
     id: 'the-thirteenth-room', title: 'The Thirteenth Room', category: 'Mystery', kind: 'Deduction',
