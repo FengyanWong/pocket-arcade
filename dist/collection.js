@@ -1,6 +1,12 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'sundown-keys', title: 'Sundown Keys', category: 'Arcade', kind: '3D free roam',
+    description: 'Walk or drive to find eight hidden tapes. Requires WebGL.',
+    tags: 'coastal city exploration open world car driving walking sunset beach pier cassette tapes music radio map collectibles 8',
+    cover: 'covers/sundown-keys.jpg', fresh: true
+  },
+  {
     id: 'puffin-putt', title: 'Puffin Putt', category: 'Arcade', kind: 'Mini golf',
     description: 'Bank shots and collect golden feathers on nine coastal holes.',
     tags: 'golf mini-golf minigolf putting ball par birdie hole-in-one course island coast seaside lighthouse puffin birds sport physics ricochet bank shots 9',
@@ -22,7 +28,7 @@ const collection = [
     id: 'bento-bay', title: 'Bento Bay', category: 'Arcade', kind: 'Time management',
     description: 'Pack eight lunches for animal commuters at the ferry pier.',
     tags: 'food cooking kitchen orders lunchbox match pictures seaside ferry rush casual timed daily',
-    cover: 'covers/bento-bay.jpg', fresh: true
+    cover: 'covers/bento-bay.jpg'
   },
   {
     id: 'switchback-run', title: 'Switchback Run', category: 'Arcade', kind: 'Ski racing',

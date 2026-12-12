@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sundown Keys · Free roam</title>
+<meta name="theme-color" content="#26213b">
+<link rel="icon" href="tape.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="assets/three.min.js"></script>
+<script defer src="drive.js"></script>
+<script defer src="models.js"></script>
+<script defer src="blocks.js"></script>
+<script defer src="beach.js"></script>
+<script defer src="world.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<canvas id="city" aria-label="Three-dimensional coastal city. Drag to look around."></canvas>
+<div class="brand"><h1>Sundown <em>Keys</em></h1><div id="district">Hotel Row</div></div>
+<nav>
+<a href="../../index.html" id="collection" title="Collection" aria-label="Collection"><svg viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></svg></a>
+<button id="music" aria-label="Radio" title="Radio" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 18V6l12-3v13M9 10l12-3"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="16" rx="3" ry="2.5"/></svg></button>
+<button id="help" aria-label="Controls and pause" title="Controls and pause"><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+</nav>
+<button id="status" title="Open city map" aria-label="Open city map"><img src="tape.svg" alt=""><span id="count">0 / 8</span></button>
+<div id="direction" hidden><span id="arrow">↑</span><span id="target"></span></div>
+<button id="radar" aria-label="Map"><canvas id="mini" width="340" height="340"></canvas></button>
+<div id="speed" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="commands"><span id="tips"></span><button id="enter"><kbd>E</kbd> Enter car</button></div>
+<div id="stick"><div id="knob"></div></div>
+<div id="mobile"><button id="extra">Run</button><button id="action">Jump</button></div>
+<dialog id="modal" aria-labelledby="title"><button id="close" aria-label="Close">×</button><h2 id="title">City map</h2>
+<div id="atlas" hidden><canvas id="map" width="700" height="550"></canvas><p id="goal"></p></div>
+<div id="instructions" hidden>
+<p>Explore the city on foot or take a parked car for a spin. Collect eight lost tapes to complete the mixtape. The gold markers on your map show where to look.</p>
+<div class="keyboard">
+<p><b>W A S D</b> or <b>arrows</b> to move or drive<br><b>Shift</b> to run · <b>Space</b> to jump or brake<br><b>E</b> to enter or leave a stopped car</p>
+<p><b>Drag</b> to look around · <b>C</b> to centre<br><b>M</b> for the map · <b>Esc</b> to pause</p>
+</div>
+<p class="touch">Use the stick to move or steer. Swipe the street to look around. Hold Run to sprint. In a car, push up to accelerate and down to reverse. Brake before getting out.</p>
+<p>Your tape collection saves on this device when storage is available.</p>
+<button id="home">Return to Hotel Row</button>
+</div>
+<button id="resume">Keep roaming</button></dialog>
+<div id="load">Opening Sundown Keys…</div>
+<script src="../../return.js"></script>
+</body>
+</html>
