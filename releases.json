@@ -192,5 +192,23 @@
       "index.html": "9de171110dc4976b6c6e02b0b82772782af53fad619e276078f8985a62415f65",
       "style.css": "fdf2d3cfee345f8015932a335aa392b77c62e0f0b7bb8469e99eb6abf2939976"
     }
+  },
+  "bento-bay": {
+    "repository": "https://github.com/FengyanWong/bento-bay",
+    "commit": "21e604e31932caf990d978bface3cc3aa59ef39c",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "engine.js": "583298ce2b7a57aadc9363fbab4daa68175e67b39d0b17364e69f4e8b04b9614",
+      "food.js": "9550bd73d1fd975bf6f705060fb6b92d15d1220e030b14c4ce0172149b7c3473",
+      "game.js": "fa80d619ebcdefb99245ca353d3928fad75443f9cf33863683913fb3bf2eced8",
+      "guests.js": "b8b72da69add9a7cdb039d0db741d58fdb966061b37e84552bea9e5f2fe5c1dd",
+      "harbour.svg": "005319e4268f150b95699f947be52edc694cc6c02a349c37ca544e1dcc117eae",
+      "index.html": "cddc7036c66f9ccabf42652428ac5bac9b6c0f0876b8af72548872a1986164cd",
+      "mark.svg": "82b810904ccf96cf205adbd2d6d536d11fc323c46423bf2d41d69cb3bcd629c8",
+      "style.css": "78affaab5d329c3bff46952acaae6aa50bb2d38b09dae8526b98bb328e013e26"
+    }
   }
 }

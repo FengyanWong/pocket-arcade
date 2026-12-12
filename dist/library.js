@@ -102,22 +102,10 @@
       el.setAttribute('aria-pressed', category === el.dataset.name);
     }
     updateCount();
-    const shelf = $('shelf');
-    shelf.replaceChildren();
-    // The three newest releases get full-size covers on the unfiltered shelf.
-    if (visible.length === collection.length && !savedOnly && category === 'All') {
-      for (const recent of [true, false]) {
-        const row = document.createElement('div');
-        row.className = 'row ' + (recent ? 'latest' : 'archive');
-        row.append(...visible.filter(game => Boolean(game.recent) === recent).map(card));
-        shelf.append(row);
-      }
-    } else {
-      const row = document.createElement('div');
-      row.className = visible.length === 4 ? 'row archive' : 'row results';
-      row.append(...visible.map(card));
-      shelf.append(row);
-    }
+    const row = document.createElement('div');
+    row.className = visible.length === collection.length || visible.length === 4 ? 'row archive' : 'row results';
+    row.append(...visible.map(card));
+    $('shelf').replaceChildren(row);
     $('empty').hidden = visible.length > 0;
     const first = savedOnly && !favourites.size;
     $('no-title').textContent = first ? 'No favourites yet' : 'No matches';

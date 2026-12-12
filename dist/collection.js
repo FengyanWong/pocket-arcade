@@ -1,28 +1,34 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'bento-bay', title: 'Bento Bay', category: 'Arcade', kind: 'Time management',
+    description: 'Pack eight lunches for animal commuters at the ferry pier.',
+    tags: 'food cooking kitchen orders lunchbox match pictures seaside ferry rush casual timed daily',
+    cover: 'covers/bento-bay.jpg', fresh: true
+  },
+  {
     id: 'switchback-run', title: 'Switchback Run', category: 'Arcade', kind: 'Ski racing',
     description: 'Carve through the gates on three alpine courses.',
     tags: 'snow mountain downhill skiing slalom sport speed race time trial',
-    cover: 'covers/switchback-run.jpg', recent: true, fresh: true
+    cover: 'covers/switchback-run.jpg', fresh: true
   },
   {
     id: 'the-thirteenth-room', title: 'The Thirteenth Room', category: 'Mystery', kind: 'Deduction',
     description: 'Find the ghost hiding in a grand hotel with thirteen rooms.',
     tags: 'logic clues deduction hotel ghost spooky detective night daily',
-    cover: 'covers/the-thirteenth-room.jpg', recent: true, fresh: true
+    cover: 'covers/the-thirteenth-room.jpg', fresh: true
   },
   {
     id: 'honeycomb-hills', title: 'Honeycomb Hills', category: 'Strategy', kind: 'Tile strategy',
     description: 'Grow a meadow of flowers and give each hive a feast.',
     tags: 'hex tiles bees flowers daily seed pollination board honey',
-    cover: 'covers/honeycomb-hills.jpg', recent: true, fresh: true
+    cover: 'covers/honeycomb-hills.jpg', fresh: true
   },
   {
     id: 'echo-aviary', title: 'Echo Aviary', category: 'Music', kind: 'Musical memory',
     description: 'Listen to the birds and repeat their growing song.',
     tags: 'memory sequence birds forest rhythm listen audio sound daily piano song music',
-    cover: 'covers/echo-aviary.jpg', fresh: true
+    cover: 'covers/echo-aviary.jpg'
   },
   {
     id: 'orbit-post', title: 'Orbit Post', category: 'Arcade', kind: 'Physics',
