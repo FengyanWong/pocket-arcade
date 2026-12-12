@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#191916">
+  <meta name="description" content="Move wooden pieces between two lamps. Make a teacup on one wall and a sailboat on the other.">
+  <title>Shadow Cabinet — Teacup &amp; Sailboat</title>
+  <link rel="icon" href="cabinet.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="cabinet.css"><link rel="stylesheet" href="stage.css"><link rel="stylesheet" href="prints.css">
+  <script defer src="engine.js"></script><script defer src="stage.js"></script><script defer src="prints.js"></script><script defer src="cabinet.js"></script>
+</head>
+<body>
+<a class="skip" href="#workbench">Skip to workbench</a>
+<header class="mast"><div class="frame mast-inner">
+  <a href="../../index.html" style="color:inherit;text-decoration:none" title="Pocket Arcade" aria-label="Back to Pocket Arcade" class="brand"><img src="cabinet.svg" width="35" height="35" alt="">Shadow Cabinet</a>
+  <nav aria-label="Cabinet"><button class="nav-btn" data-act="collection"><span data-icon="library"></span>Collection</button><button class="nav-btn" data-act="help"><span data-icon="help"></span>How to play</button></nav>
+</div></header>
+<main class="frame">
+  <section class="intro" aria-labelledby="puzzle-title"><div>
+    <div class="kicker"><i></i><span id="study-label">Shadow study 01</span></div>
+    <h1 id="puzzle-title" tabindex="-1">Teacup <em>&amp;</em> Sailboat</h1>
+    <p id="objective">Arrange the wooden pieces to cast both silhouettes at once.</p>
+  </div><div class="intro-stats"><div class="move-count"><span id="move-count">0</span><span>moves</span></div><span class="stat-rule"></span><div class="state-indicator" id="state-indicator"><i></i> In progress</div></div></section>
+  <div class="bench-layout">
+    <section id="workbench" class="surface bench" tabindex="-1" aria-labelledby="bench-title">
+      <header class="surface-top"><div class="section-heading"><span data-icon="cube"></span><h2 id="bench-title">Workbench</h2></div>
+      <div class="tools"><button class="tool" id="guide" data-act="guides" aria-pressed="false"><span data-icon="guides"></span><span>Guides</span></button><i></i><button class="tool" id="undo" data-act="undo" title="Undo last move (Z)" aria-label="Undo last move"><span data-icon="undo"></span></button><button class="tool" id="reset-study" data-act="reset" title="Reset this study" aria-label="Reset this study"><span data-icon="reset"></span></button></div></header>
+      <div id="stage" aria-label="Wooden workbench and two shadow walls"></div>
+      <div class="bench-caption"><span><span data-icon="hand"></span>Drag a piece along the grid to slide it.</span><span class="rotate-tip"><kbd>R</kbd> Rotate</span></div>
+    </section>
+    <aside class="surface sheets" aria-labelledby="sheets-title">
+      <header class="surface-top"><div class="section-heading"><span data-icon="panels"></span><h2 id="sheets-title">Projection sheets</h2></div></header>
+      <div class="sheets-inner">
+        <div id="modes" class="segmented" aria-label="Projection display"></div>
+        <div id="projections"></div>
+        <div id="print-key" class="print-key"></div>
+        <div id="hint-area"></div>
+      </div>
+    </aside>
+  </div>
+  <section class="surface tray" aria-labelledby="tray-title">
+    <div class="tray-collection"><div class="tray-head"><div class="section-heading"><span data-icon="pieces"></span><h2 id="tray-title">Piece tray</h2></div><span class="metadata" id="piece-count"></span></div><div id="pieces" aria-label="Choose a wooden piece"></div></div>
+    <div class="manipulator" id="manipulator"></div>
+  </section>
+</main>
+<dialog id="sheet" aria-labelledby="sheet-title"><div id="dialog-body"></div></dialog>
+<div class="sr-only" aria-live="polite" role="status" id="status"></div>
+<noscript>Enable JavaScript to cast the shadows.</noscript>
+<script src="../../return.js"></script>
+</body></html>

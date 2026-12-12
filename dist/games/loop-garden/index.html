@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f0da">
+<title>Loop Garden · Plant a little music</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="music.js"></script>
+<script defer src="art.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo"><img src="icon.svg" alt=""><h1>Loop Garden</h1></div>
+    <div class="utility">
+      <a id="collection" href="../../index.html" hidden>Collection</a>
+      <button id="help" aria-label="How to play" title="How to play"><i data-icon="help"></i></button>
+      <button id="export" aria-label="Export WAV" title="Export WAV"><i data-icon="download"></i><span>Export WAV</span></button>
+    </div>
+  </header>
+  <section class="workbench" aria-label="Loop controls">
+    <button id="choose" aria-haspopup="dialog" title="Choose another garden">
+      <span><small id="seed"></small><strong id="name"></strong></span><i data-icon="down"></i>
+    </button>
+    <button id="grow" title="Grow a new melody"><i data-icon="sprout"></i>Grow</button>
+    <div class="bpm">
+      <label for="tempo">Tempo <span><output id="speed"></output> BPM</span></label>
+      <input type="range" min="60" max="144" step="1" id="tempo" value="104">
+    </div>
+    <div class="transport">
+      <button id="rewind" title="Back to start" aria-label="Back to start"><i data-icon="rewind"></i></button>
+      <button id="play"><i data-icon="play"></i>Play</button>
+    </div>
+  </section>
+  <div class="sheet">
+    <div class="pages" aria-label="Bar">
+      <button data-bar="0">Bar 1</button><button data-bar="1">Bar 2</button>
+    </div>
+    <div id="grid" role="group" aria-label="Plant notes. Use arrow keys, then Space to plant or pick."></div>
+    <div id="meadow" aria-hidden="true"></div>
+  </div>
+  <footer>
+    <p><i data-icon="bud"></i><span>Tap a spot to plant a note. Tap a flower to pick it.</span></p>
+    <div>
+      <button id="undo" disabled title="Undo the last edit"><i data-icon="undo"></i>Undo</button>
+      <button id="clear" title="Clear all notes"><i data-icon="clear"></i>Clear</button>
+    </div>
+  </footer>
+  <p id="status" role="status"></p>
+</main>
+<dialog id="dialog" aria-labelledby="heading">
+  <div class="dialog-top"><h2 id="heading">Gardens</h2><button id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+  <section id="library" hidden>
+    <div id="examples"></div>
+    <form id="seed-form">
+      <label for="number">Grow from seed <span>1 – 9999</span></label>
+      <div><input type="number" min="1" max="9999" required id="number"><button class="solid">Plant</button></div>
+    </form>
+    <p class="note">Changing gardens replaces your loop. Undo brings it back.</p>
+  </section>
+  <section id="guide" hidden>
+    <p>Each column is a moment in your loop. Choose a spot for a note, then press <b>Play</b>. Plant several flowers in one column for a chord.</p>
+    <p>The top six rows are melody notes. The two bottom rows add a soft tick and a kick drum. Tap a row label to preview its sound.</p>
+    <p>Pick a title for example gardens or use <b>Grow</b> to start a new tune. A seed recreates its original tune, before any edits.</p>
+    <p>Use arrow keys to move, <b>Space</b> to plant, <b>P</b> to play or pause and <b>Z</b> to undo.</p>
+    <p>When available, browser storage saves the current loop here. <b>Export WAV</b> downloads two seamless bars for your music library.</p>
+  </section>
+</dialog>
+<script src="../../return.js"></script>
+</body>
+</html>

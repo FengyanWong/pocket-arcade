@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e151f">
+  <meta name="description" content="Dispatch the last trains across a coastal railway. Hold a connection, rewind the clock, and see who makes it home.">
+  <title>Last Train Home · Nightline Dispatch</title>
+  <link rel="icon" type="image/svg+xml" href="signal.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="map.css">
+  <link rel="stylesheet" href="records.css">
+  <script defer src="engine.js"></script>
+  <script defer src="map.js"></script>
+  <script defer src="records.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+  <a class="skip" href="#console">Skip to dispatch controls</a>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a href="../../index.html" style="color:inherit;text-decoration:none" title="Pocket Arcade" aria-label="Back to Pocket Arcade" class="wordmark"><span class="logo-icon" data-icon="logo"></span>Nightline<span class="wordmark-extra"> / Dispatch</span></a>
+      <nav aria-label="Game controls">
+        <button class="top-button" data-action="sound" id="sound" aria-pressed="false"><span data-icon="mute"></span><span>Sound off</span></button>
+        <button class="top-button" data-action="help"><span data-icon="help"></span><span>How to play</span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="frame hero-inner">
+        <div class="hero-meta"><span data-icon="moon"></span>Westhaven <span class="hero-divider"></span> Night shift</div>
+        <h1>Last Train Home</h1>
+        <p>Three trains. One last ferry. Get as many people home as you can.</p>
+      </div>
+    </section>
+    <div class="frame dashboard" id="console" tabindex="-1">
+      <section class="transport" aria-label="Shift playback">
+        <div class="clock-section"><span class="micro">Shift clock</span><span id="clock">23:42</span></div>
+        <div class="scrubber">
+          <div class="scrub-caption"><button type="button" data-action="jump-desk" id="play-state">Decision due</button><span>23:00 – 00:00</span></div>
+          <label class="sr-only" for="time-range">Rewind or advance the shift clock</label>
+          <div class="range-stack"><div id="timeline-marks" aria-hidden="true"></div><input type="range" min="0" max="60" step="1" value="42" id="time-range"></div>
+        </div>
+        <div class="playback-buttons">
+          <button class="control" data-action="rewind" title="Rewind to the previous departure decision"><span data-icon="rewind"></span><span class="control-word">Rewind</span></button>
+          <button class="control play" data-action="play" id="play" aria-label="Play shift"><span data-icon="play"></span></button>
+          <button class="control speed" data-action="speed" id="speed" title="Change playback speed" aria-label="Playback speed, 1 times">1×</button>
+        </div>
+        <div class="score"><span class="score-icon" data-icon="home"></span><div><span class="micro">Home safe</span><span class="score-number"><b id="home-count">0</b><span> / </span><span id="rider-count">96</span></span></div></div>
+      </section>
+      <div class="workstation">
+        <section class="card network" aria-label="Rail network">
+          <header class="card-head"><div class="card-title"><span class="map-icon" data-icon="network"></span><h2>Network map</h2></div><span class="map-meta">Westhaven Rail</span></header>
+          <div id="rail-map" aria-label="Interactive network map"></div>
+          <div class="legend" id="legend" aria-label="Inspect a service"></div>
+        </section>
+        <section class="card decision" id="decision" aria-label="Dispatch desk" tabindex="-1"></section>
+      </div>
+      <section class="records card" aria-label="Shift records">
+        <nav class="record-tabs" aria-label="Shift record views" id="record-tabs"></nav>
+        <div id="record-panel"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="sheet" aria-labelledby="sheet-title"><div id="sheet-content"></div></dialog>
+  <div class="sr-only" aria-live="polite" role="status" id="announce"></div>
+  <noscript>Enable JavaScript to dispatch the trains.</noscript>
+<script src="../../return.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+.shadow-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 900 / 465;
+  min-height: 0;
+  overflow: hidden;
+  background: #25251f;
+  isolation: isolate;
+}
+
+.shadow-stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.shadow-stage canvas[data-hover="piece"] {
+  cursor: grab;
+}
+
+.shadow-stage canvas[data-dragging="true"] {
+  cursor: grabbing;
+  touch-action: none;
+}

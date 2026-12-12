@@ -1,0 +1,202 @@
+.railmap-host {
+  --rail-local: #69d8bf;
+  --rail-branch: #ffb956;
+  --rail-coast: #b4a2fa;
+  --rail-ferry: #78bedf;
+  background: #101e2c;
+  width: 100%;
+  max-width: 100%;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.railmap-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.railmap-svg .rail-city-blocks {
+  fill: #34485a;
+  stroke: #54697b;
+  stroke-width: .4;
+  opacity: .28
+}
+
+.railmap-svg .rail-road {
+  fill: none;
+  stroke: #577084;
+  stroke-width: 2.1;
+  opacity: .2
+}
+
+.railmap-svg .rail-contour {
+  fill: none;
+  stroke: #4c756d;
+  stroke-width: 1.4;
+  opacity: .25
+}
+
+.railmap-svg .rail-shore {
+  fill: none;
+  stroke: #507e91;
+  stroke-width: 1.25;
+  opacity: .72
+}
+
+.railmap-svg .rail-docks {
+  fill: #1b3343;
+  stroke: #496776;
+  stroke-width: .65
+}
+
+.railmap-svg .rail-sleeper,
+.railmap-svg .rail-line {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round
+}
+
+.railmap-svg .rail-sleeper {
+  stroke: #081622;
+  stroke-width: 8
+}
+
+.railmap-svg .rail-line {
+  stroke: currentColor;
+  stroke-width: 3.7
+}
+
+.railmap-svg .rail-local {
+  color: var(--rail-local)
+}
+
+.railmap-svg .rail-branch {
+  color: var(--rail-branch)
+}
+
+.railmap-svg .rail-coast {
+  color: var(--rail-coast)
+}
+
+.railmap-svg .rail-ferry {
+  color: var(--rail-ferry)
+}
+
+.railmap-svg path.rail-ferry {
+  stroke-width: 2.15;
+  stroke-dasharray: 4 5
+}
+
+.railmap-svg .rail-station,
+.railmap-svg .rail-vehicle {
+  cursor: pointer;
+  outline: none
+}
+
+.railmap-svg .rail-target,
+.railmap-svg .rail-vehicle-target {
+  fill: transparent
+}
+
+.railmap-svg .rail-station-ring {
+  fill: #111e2a;
+  stroke: #ecf0e7;
+  stroke-width: 2.8
+}
+
+.railmap-svg .rail-hub-centre {
+  fill: #ecf0e7
+}
+
+.railmap-svg .rail-station-halo {
+  fill: #ffc876;
+  fill-opacity: 0;
+  stroke: #ffca79;
+  stroke-opacity: 0;
+  stroke-width: 1.2
+}
+
+.railmap-svg .rail-station[aria-pressed="true"] .rail-station-halo {
+  fill-opacity: .095;
+  stroke-opacity: .72
+}
+
+.railmap-svg .rail-station[aria-pressed="true"] .rail-station-ring {
+  stroke: #ffce86;
+  stroke-width: 3.4
+}
+
+.railmap-svg .rail-station[aria-pressed="true"] .rail-hub-centre {
+  fill: #ffce86
+}
+
+.railmap-svg .rail-station-name {
+  fill: #e6eaf0;
+  stroke: #111e2b;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  paint-order: stroke fill;
+  font: 600 16px/1 "DM Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: .02em
+}
+
+.railmap-svg .rail-station[aria-pressed="true"] .rail-station-name {
+  fill: #ffe0a9
+}
+
+.railmap-svg .rail-station:hover .rail-station-ring,
+.railmap-svg .rail-station:focus-visible .rail-station-ring {
+  stroke: white;
+  stroke-width: 4
+}
+
+.railmap-svg .rail-station:focus-visible .rail-station-halo {
+  stroke: #fff;
+  stroke-width: 2;
+  stroke-opacity: 1
+}
+
+.railmap-svg .rail-badge-shell {
+  fill: currentColor;
+  stroke: #10202c;
+  stroke-width: 1.8
+}
+
+.railmap-svg .rail-vehicle:hover .rail-badge-shell,
+.railmap-svg .rail-vehicle:focus-visible .rail-badge-shell,
+.railmap-svg .rail-vehicle[aria-pressed="true"] .rail-badge-shell {
+  stroke: #fff;
+  stroke-width: 2
+}
+
+.railmap-svg .rail-code {
+  fill: #14202a;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font: 700 10px "IBM Plex Mono", ui-monospace, monospace
+}
+
+.railmap-svg .rail-vehicle-glyph {
+  stroke: #14202a;
+  fill: none;
+  stroke-width: 1;
+  stroke-linejoin: round;
+  stroke-linecap: round
+}
+
+.railmap-svg .rail-leader {
+  stroke: currentColor;
+  stroke-width: 1;
+  stroke-opacity: .85;
+  pointer-events: none
+}
+
+.railmap-host[data-map-size="narrow"] .rail-station-name {
+  font-size: 13.8px;
+  letter-spacing: 0
+}
+
+.railmap-host[data-map-size="narrow"] .rail-line:not(.rail-ferry) {
+  stroke-width: 3.1
+}

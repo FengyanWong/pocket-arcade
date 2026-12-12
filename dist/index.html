@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pocket Arcade · Game library</title>
+  <meta name="description" content="A little shelf of offline games and a musical garden. Explore the library, save favourites or take a chance on a surprise.">
+  <meta name="theme-color" content="#f9f8ff">
+  <link rel="icon" href="pad.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="arcade.css">
+  <script defer src="collection.js"></script>
+  <script defer src="library.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="shell head">
+      <a class="brand" href="index.html"><img width="56" height="48" src="pad.svg" alt="">Pocket Arcade</a>
+      <div class="quick">
+        <button id="saved" aria-pressed="false" aria-label="Favourites"><span data-icon="heart"></span><span class="wide">Favourites</span><span id="saved-count"></span></button>
+        <button id="random"><span data-icon="dice"></span>Surprise me</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="top">
+      <h1><span id="heading">Game library</span><svg viewBox="0 0 52 52" aria-hidden="true"><g stroke="#211c37" stroke-width="2.5" stroke-linejoin="round"><path fill="#ffce46" d="M22 3C24 19 27 22 42 24 27 26 24 29 22 45 20 29 17 26 2 24 17 22 20 19 22 3Z"/><path fill="#ad92ff" d="M42 0v14M35 7h14m-7 26v14m-7-7h14" stroke-linecap="round" stroke-width="3"/></g></svg></h1>
+      <div class="find">
+        <span data-icon="search"></span>
+        <input type="search" aria-label="Search games" placeholder="Search games" id="search" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </div>
+    </div>
+    <div class="filter-row">
+      <div id="filters" role="group" aria-label="Filter by category"></div>
+      <div id="total" role="status" aria-live="polite"></div>
+    </div>
+    <div id="shelf"></div>
+    <section id="empty" hidden>
+      <img src="pad.svg" width="76" alt="">
+      <h2 id="no-title">No matches</h2>
+      <p id="no-desc"></p>
+      <button id="clear">Show all games</button>
+    </section>
+    <noscript>Turn on JavaScript to use the game library.</noscript>
+  </main>
+  <footer class="shell">
+    <span><span data-icon="device"></span> Progress saves in this browser when storage is available.</span>
+    <nav aria-label="Library resources">
+      <a href="https://github.com/search?q=user%3AFengyanWong+topic%3Afengyanwong-arcade&amp;type=repositories" target="_blank" rel="noopener noreferrer">GitHub collection</a>
+      <button id="about"><span data-icon="info"></span>About the arcade</button>
+    </nav>
+  </footer>
+  <dialog aria-labelledby="title">
+    <div class="inside">
+      <button id="close" aria-label="Close"><span data-icon="close"></span></button>
+      <img src="pad.svg" width="68" height="58" alt="">
+      <h2 id="title">Pocket Arcade</h2>
+      <p>Six games and a music maker, all playable here. Pick a cover to start or use Surprise me to launch a random title from your current selection.</p>
+      <p>Tap the heart on a cover to add it to Favourites. Press <kbd>/</kbd> to search the library by name, genre or keyword.</p>
+      <p>Each title keeps its own progress in this browser. Playing here starts a separate save from any standalone copy.</p>
+      <button id="done">Back to the library</button>
+    </div>
+  </dialog>
+</body>
+</html>
