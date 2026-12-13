@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120e30">
+<title>Neon Paws · Rooftop rhythm</title>
+<link rel="icon" href="dj.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="rhythm.js"></script>
+<script defer src="synth.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="paw" viewBox="0 0 56 48">
+<ellipse cx="8" cy="21" rx="6" ry="8" transform="rotate(-28 8 21)"/>
+<ellipse cx="20" cy="10" rx="6.6" ry="9" transform="rotate(-12 20 10)"/>
+<ellipse cx="36" cy="10" rx="6.6" ry="9" transform="rotate(12 36 10)"/>
+<ellipse cx="48" cy="21" rx="6" ry="8" transform="rotate(28 48 21)"/>
+<path d="M28 20c-7 0-11 5-16 13-6 10 1 17 11 13q5-2 10 0c10 4 17-3 11-13-5-8-9-13-16-13Z"/>
+</symbol>
+</svg>
+<header>
+<h1><svg aria-hidden="true"><use href="#paw"/></svg>Neon <i>Paws</i></h1>
+<nav>
+<a href="../../index.html" id="collection" aria-label="Collection" title="Collection"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span>Collection</span></a>
+<button id="sound" aria-label="Sound" title="Sound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3Z"/><path id="waves"/></svg></button>
+<button id="help" aria-label="How to play" title="How to play">?</button>
+<button id="pause" aria-label="Pause game" title="Pause game" hidden><svg viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg></button>
+</nav>
+</header>
+<main>
+<div class="rooftop">
+<div class="marquee"><span id="bestLabel">Personal best</span><b id="best">000000</b></div>
+<img class="dj" src="dj.svg" alt="An orange tabby DJ mixing on a rooftop">
+<div class="eq" aria-hidden="true"></div>
+</div>
+<section class="machine" aria-label="Rhythm lanes">
+<div class="stripes"><i></i><i></i><i></i><i></i></div>
+<div class="track">
+<div id="notes"></div>
+<div id="judgment" role="status"></div>
+<div id="count"></div>
+<div class="line"></div>
+</div>
+<div id="pads">
+<button data-lane="0" aria-label="Lane 1, D"><b>D</b></button>
+<button data-lane="1" aria-label="Lane 2, F"><b>F</b></button>
+<button data-lane="2" aria-label="Lane 3, J"><b>J</b></button>
+<button data-lane="3" aria-label="Lane 4, K"><b>K</b></button>
+</div>
+</section>
+<section id="menu" class="panel" aria-label="Choose a track">
+<h2>Choose a track</h2>
+<div id="songs"></div>
+<button id="practice" aria-pressed="false" title="Play at 75% speed"><span>Practice <small>75% speed</small></span><i></i></button>
+<button id="play" class="primary"><svg viewBox="0 0 18 20" aria-hidden="true"><path fill="currentColor" d="M2 2q0-2 2-1l13 8q2 1 0 2L4 19q-2 1-2-1Z"/></svg>Play track</button>
+<div id="how">Hit <b>D F J K</b> as the notes reach the line.</div>
+</section>
+<section id="live" class="panel" aria-label="Current track" hidden>
+<div class="live-title"><small id="tempo"></small><h2 id="current"></h2></div>
+<div class="meter"><div id="progress"></div></div>
+<div class="numbers">
+<div>Score<b id="score"></b></div><div>Combo<b id="combo"></b></div><div>Accuracy<b id="accuracy"></b></div>
+</div>
+<div id="legend">Hit <b>D F J K</b> on the beat</div>
+</section>
+</main>
+<dialog id="modal" aria-labelledby="title"><h2 id="title"></h2><div id="body"></div></dialog>
+<noscript>Enable JavaScript to play Neon Paws.</noscript>
+<script src="../../return.js"></script>
+</body>
+</html>

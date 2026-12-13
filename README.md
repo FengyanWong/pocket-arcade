@@ -1,13 +1,13 @@
 # Pocket Arcade
 
 <p>
+  <img width="24%" src="dist/covers/neon-paws.jpg" alt="An orange tabby in glowing headphones mixing music above the Tokyo skyline">
   <img width="24%" src="dist/covers/summit-snacks.jpg" alt="A red panda holding up wild strawberries on a mountain trail">
   <img width="24%" src="dist/covers/sundown-keys.jpg" alt="A courier watching an orange coupe cruise past palm trees at sunset">
   <img width="24%" src="dist/covers/puffin-putt.jpg" alt="A puffin in a green cap lining up a putt beside the sea">
-  <img width="24%" src="dist/covers/glowcap-grove.jpg" alt="A firefly lighting a trail through a grove of mushrooms">
 </p>
 
-Sixteen browser games and a music maker. [Download all 17 titles](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract the archive and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
+Seventeen browser games and a music maker. [Download all 18 titles](https://github.com/FengyanWong/pocket-arcade/archive/refs/heads/main.zip), extract the archive and open [dist/index.html](dist/index.html). The library, games, fonts, artwork and audio work offline.
 
 Choose a category or press **/** to search. Type **new** to see the four latest games. Click a cover to start. Use the hearts to build a list of favourites, then choose **Surprise me** to play a random title from the current selection. Select **Collection** or the game’s header logo to get back.
 
@@ -17,6 +17,9 @@ Each project has a separate repository and test suite. Follow a project name for
 
 | Category | Project | What to try |
 | --- | --- | --- |
+| Music | [Neon Paws](https://github.com/FengyanWong/neon-paws) | Join a rooftop cat DJ and tap four lanes to three original synth tracks. Learn the beats in practice mode, then build a combo. |
+| Music | [Echo Aviary](https://github.com/FengyanWong/echo-aviary) | Repeat an eight-round birdsong from memory, or improvise in free play. |
+| Music | [Loop Garden](https://github.com/FengyanWong/loop-garden) | Plant a melody, layer percussion and export a seamless WAV file. |
 | Strategy | [Summit Snacks](https://github.com/FengyanWong/summit-snacks) | Guide a red panda up three alpine trails. Assign dice to hike, forage and take shelter. Reach the summit in seven days. |
 | Strategy | [Pearl Drift](https://github.com/FengyanWong/pearl-drift) | Go deeper for double treasure or surface before the same creature appears twice. You get one sonar scan on each of three dives. |
 | Strategy | [Honeycomb Hills](https://github.com/FengyanWong/honeycomb-hills) | Place flowers and hives to make the most honey in sixteen turns. |
@@ -32,8 +35,6 @@ Each project has a separate repository and test suite. Follow a project name for
 | Puzzles | [Tideglass](https://github.com/FengyanWong/tideglass) | Route a beam through mirrors and prisms to light every lighthouse. |
 | Mystery | [The Thirteenth Room](https://github.com/FengyanWong/the-thirteenth-room) | Compare guest reports to find a ghost at the Hôtel Belle Lune. |
 | Mystery | [Alibi Bureau](https://github.com/FengyanWong/alibi-bureau) | Use witness interviews and records from a radio station to prove an accusation. |
-| Music | [Echo Aviary](https://github.com/FengyanWong/echo-aviary) | Repeat an eight-round birdsong from memory, or improvise in free play. |
-| Music | [Loop Garden](https://github.com/FengyanWong/loop-garden) | Plant a melody, layer percussion and export a seamless WAV file. |
 
 ## Find them on GitHub
 
@@ -51,4 +52,4 @@ The launcher ships with playable snapshots in [dist/games](dist/games). Each bun
 
 Run `node verify.cjs` with Node.js 18 or newer to verify the catalogue, artwork, local references, scripts and bundled files. No package installation is required.
 
-The launcher uses [DM Sans](dist/dm-sans-license.txt). The fourteen illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.
+The launcher uses [DM Sans](dist/dm-sans-license.txt). The fifteen illustrations in [dist/covers](dist/covers) were made with ImageGen. The other covers come from their respective games.

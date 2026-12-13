@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="345" viewBox="0 0 400 345">
+  <title>A smiling orange tabby DJ mixing a record and playing a synthesizer</title>
+  <defs>
+    <linearGradient id="tabby" x2=".19" y2="1">
+      <stop stop-color="#ffcb55"/><stop offset=".38" stop-color="#ff9b2e"/><stop offset=".84" stop-color="#fa6826"/><stop offset="1" stop-color="#ea3b49"/>
+    </linearGradient>
+    <linearGradient id="milk" x1=".46" y1=".25" x2=".5" y2="1">
+      <stop stop-color="#fff9d0"/><stop offset=".69" stop-color="#ffe5a8"/><stop offset="1" stop-color="#ffb887"/>
+    </linearGradient>
+    <linearGradient id="soda" x1=".26" y1="0" x2=".7" y2="1">
+      <stop stop-color="#b6ffef"/><stop offset=".31" stop-color="#38fffa"/><stop offset=".69" stop-color="#01bdff"/><stop offset="1" stop-color="#5564f7"/>
+    </linearGradient>
+    <linearGradient id="pop" x1=".35" y1=".1" x2=".6" y2="1">
+      <stop stop-color="#ff91d3"/><stop offset=".4" stop-color="#ff368d"/><stop offset="1" stop-color="#bd169e"/>
+    </linearGradient>
+    <linearGradient id="twilight" x1=".1" y1=".2" x2=".6" y2=".89">
+      <stop stop-color="#7342dc"/><stop offset=".58" stop-color="#482386"/><stop offset="1" stop-color="#231949"/>
+    </linearGradient>
+    <linearGradient id="deck" x2=".17" y2="1">
+      <stop stop-color="#b274ff"/><stop offset=".45" stop-color="#8f4efa"/><stop offset="1" stop-color="#6329c1"/>
+    </linearGradient>
+    <linearGradient id="glow">
+      <stop stop-color="#4ffdfb"/><stop offset=".57" stop-color="#9b79ff"/><stop offset="1" stop-color="#ff4bd3"/>
+    </linearGradient>
+    <path id="star" d="M0-17Q2-3 13 0 2 3 0 17-2 3-13 0-2-3 0-17Z"/>
+    <g id="cup">
+      <rect x="54" y="74" width="45" height="90" rx="17" fill="#291853"/>
+      <rect x="50" y="77" width="32" height="84" rx="14" fill="url(#pop)" stroke-width="5"/>
+      <rect x="36" y="82" width="33" height="73" rx="14" fill="url(#soda)" stroke-width="5"/>
+      <path d="M44 114V98Q44 91 53 90" fill="none" stroke="#d7fff2" stroke-width="4"/>
+      <path d="M44 136V117Q44 106 52 106T61 117V136Q61 145 52 145T44 136Z" fill="#32216f" stroke-width="3"/>
+      <path d="M51 114V128M56 120V137" stroke="#4ffefb" stroke-width="3"/>
+    </g>
+    <g id="pad" stroke-width="3">
+      <rect x="0" y="3" width="23" height="13" rx="4" fill="#352058"/>
+      <rect width="23" height="12" rx="4"/>
+      <path d="M5 4H16" stroke="#fffeed" stroke-width="2" opacity=".72"/>
+    </g>
+    <g id="knob" stroke-width="3.5">
+      <rect x="-10" y="-6" width="20" height="17" rx="7" fill="#421e84"/>
+      <ellipse rx="10" ry="7" cy="-5" fill="#a794ff"/>
+      <path d="M0-5 5-10" stroke-width="3"/>
+    </g>
+    <g id="paw">
+      <path d="M-31-14Q-29-28-11-28 19-30 33-6 42 11 29 16 23 19 17 16 12 27-2 23L-7 20Q-17 27-29 19-40 10-31-14Z" fill="url(#milk)"/>
+      <path d="M-8 19Q-12 12-8 6M17 16Q20 10 15 3" fill="none" stroke-width="4.4"/>
+      <path d="M-25-1Q-20-17-5-18" stroke="#fffde4" fill="none" stroke-width="5.5"/>
+    </g>
+  </defs>
+  <style>
+    @keyframes bob {
+      0%,100% {transform:translateY(2px) rotate(-2.5deg)}
+      25% {transform:translateY(-2px) rotate(0deg)}
+      50% {transform:translateY(2px) rotate(2.5deg)}
+      75% {transform:translateY(-2px) rotate(0deg)}
+    }
+    @keyframes flash {0%,100% {opacity:1} 55% {opacity:.44}}
+    @media (prefers-reduced-motion:no-preference) {
+      #head {transform-origin:200px 152px;animation:bob 1.08s ease-in-out infinite}
+      .beat {animation:flash .54s ease-in-out infinite}
+      .offbeat {animation:flash .54s -.27s ease-in-out infinite}
+    }
+  </style>
+  <g stroke="#160e38" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Counterpoint and headphone lead -->
+    <g stroke="none">
+      <use href="#star" class="beat" transform="translate(38 54) scale(1.2)" fill="#ffd762"/>
+      <use href="#star" class="offbeat" transform="translate(61 29) scale(.66)" fill="#54fff0"/>
+      <use href="#star" class="offbeat" transform="translate(364 40) scale(1.16)" fill="#ff70c7"/>
+      <use href="#star" class="beat" transform="translate(382 63) scale(.62)" fill="#54fff0"/>
+      <use href="#star" class="beat" transform="translate(24 184) scale(.8)" fill="#ff74c2"/>
+    </g>
+    <path d="M61 149C31 194 94 188 59 221L51 232" fill="none" stroke-width="13"/>
+    <path d="M61 149C31 194 94 188 59 221L51 232" fill="none" stroke-width="5" stroke="#26deff"/>
+    <path d="M296 221Q338 224 343 181 344 159 360 159 384 158 379 193T341 242Z" fill="url(#tabby)"/>
+    <path d="M343 183Q359 192 376 182L374 197Q356 206 340 195ZM335 207Q344 219 362 218L352 232 326 220Z" stroke="none" fill="#bc3336"/>
+    <path d="M352 177Q355 163 366 169" stroke="#ffd561" stroke-width="5" fill="none"/>
+
+    <!-- Silk jacket with a little zip pull -->
+    <path fill="url(#twilight)" d="M116 175Q72 193 72 245L324 248Q325 193 277 174Z"/>
+    <path d="M91 227Q95 198 124 189L134 201 129 222Z" fill="url(#soda)"/>
+    <path d="M305 226Q299 197 274 188L261 201 269 221Z" fill="url(#pop)"/>
+    <path d="M137 180 165 227 201 247 254 208 266 180Z" fill="#ff742b"/>
+    <path d="M167 201 200 236 233 201Z" fill="url(#milk)" stroke-width="4"/>
+    <circle cx="199" cy="218" r="10" fill="#ffe057" stroke-width="4.6"/>
+    <path d="M201 215 196 220" stroke-width="3"/>
+
+    <!-- Bevelled twin-channel deck -->
+    <path d="M23 306V333Q23 339 31 339H76Q84 339 84 332V306M316 306V333Q316 339 324 339H369Q377 339 377 332V306" fill="#2c1c57"/>
+    <path d="M6 298 394 298V318Q394 329 382 330H18Q6 330 6 318Z" fill="#321b70"/>
+    <path d="M12 317V302L388 301V317Q388 324 379 324H22Q13 324 12 317Z" fill="url(#glow)" stroke="none"/>
+    <path d="M6 294 36 225Q39 217 49 217H351Q361 217 364 225L394 294Q398 307 383 309H17Q2 307 6 294Z" fill="url(#deck)"/>
+    <path d="M14 294 43 226H354L384 294" stroke="url(#glow)" stroke-width="4" fill="none"/>
+    <rect x="48" y="309" width="120" height="16" rx="6" fill="#1f174c" stroke-width="4"/>
+    <path d="M61 317H79M89 317H107M117 317H135M145 317H155" stroke="#825bd0" stroke-width="4"/>
+    <path d="M222 316H246M257 316H281" stroke="#210f42" stroke-width="8"/>
+    <g class="offbeat" stroke="none" fill="#fff5bb">
+      <circle cx="322" cy="317" r="3"/><circle cx="335" cy="317" r="3"/><circle cx="348" cy="317" r="3"/>
+    </g>
+
+    <!-- Platter and vinyl -->
+    <ellipse cx="124" cy="268" rx="92" ry="34" fill="url(#soda)" stroke-width="5"/>
+    <ellipse cx="124" cy="262" rx="90" ry="33" fill="#2d205d" stroke-width="5"/>
+    <ellipse cx="124" cy="262" rx="82" ry="28" fill="#160e38" stroke="#6246bb" stroke-width="2.5"/>
+    <path d="M118 261 55 247Q65 240 90 237L129 261 195 274Q189 281 159 287Z" fill="#422c81" stroke="none"/>
+    <g stroke="#885aff" stroke-width="1.6" fill="none" opacity=".72">
+      <ellipse cx="124" cy="262" rx="70" ry="23"/><ellipse cx="124" cy="262" rx="59" ry="18"/>
+    </g>
+    <ellipse cx="124" cy="262" rx="36" ry="13" fill="url(#pop)" stroke-width="3.4"/>
+    <ellipse cx="124" cy="262" rx="8" ry="4" fill="#ffdf78" stroke-width="2.5"/>
+    <path d="M44 295 60 295" stroke="#ff9ccf" stroke-width="5"/>
+    <!-- Tonearm -->
+    <path d="M199 244 207 268 174 283" fill="none" stroke-width="11"/>
+    <path d="M199 244 207 268 174 283" fill="none" stroke-width="4" stroke="#b1fbff"/>
+    <use href="#knob" x="199" y="246"/>
+    <path d="m168 277 12-3 8 8-15 5Z" fill="#ffb02e" stroke-width="3"/>
+
+    <!-- Synth pads, faders and beat lamps -->
+    <path d="M230 231H344L371 297H229Z" stroke-width="4.5" fill="#361968"/>
+    <path d="M243 242V285M268 242 272 285" stroke="#160e38" stroke-width="8"/>
+    <path d="M243 243V284M268 243 272 284" stroke="#925de2" stroke-width="2.4"/>
+    <use href="#knob" x="243" y="265"/>
+    <use href="#knob" x="271" y="281"/>
+    <g class="beat" fill="#4dffe6">
+      <use href="#pad" x="289" y="253"/><use href="#pad" x="319" y="272"/>
+    </g>
+    <g class="offbeat" fill="#ff459d">
+      <use href="#pad" x="318" y="253"/><use href="#pad" x="290" y="272"/>
+    </g>
+    <path d="m349 273 4 11" stroke="#ffd658" stroke-width="4.5"/>
+
+    <!-- The head moves independently from the paws. -->
+    <g id="head">
+      <path fill="none" stroke-width="30" d="M72 109C73-11 326-11 328 109"/>
+      <path fill="none" stroke="url(#glow)" stroke-width="17" d="M72 109C73-11 326-11 328 109"/>
+      <path fill="none" stroke="#6745d6" stroke-width="7" d="M72 116C73-4 326-4 328 116"/>
+      <use href="#cup" transform="rotate(-10 75 120)"/>
+      <use href="#cup" transform="translate(400 0) scale(-1 1) rotate(-10 75 120)"/>
+
+      <!-- Ears, cheeks and crown form one silhouette -->
+      <path fill="url(#tabby)" d="M95 101Q88 67 87 29 87 13 96 13 112 13 155 48 200 32 245 48 288 13 304 13 313 13 313 29 312 67 305 101 317 120 316 139L324 150 311 152 317 163 304 164Q278 205 200 207 122 205 96 164L83 163 89 152 76 150 84 139Q83 120 95 101Z"/>
+      <path d="M98 97Q90 32 95 21 107 21 152 55L144 60Q119 41 102 37Z" fill="#fff190" stroke="none"/>
+      <path d="M307 30Q313 54 302 100L307 116Q297 79 271 65L249 53Q287 22 302 21Z" fill="#ff815c" stroke="none"/>
+      <path d="M108 80Q101 41 103 34 120 39 140 62Z" fill="url(#pop)" stroke="#ac353a" stroke-width="5"/>
+      <path d="M292 80Q299 41 297 34 280 39 260 62Z" fill="url(#pop)" stroke="#ac353a" stroke-width="5"/>
+      <path d="M115 76 112 61 121 65 120 54 137 64ZM285 76 288 61 279 65 280 54 263 64Z" fill="#ffbd73" stroke="none"/>
+      <path d="M99 91Q119 69 149 56M301 91Q281 69 251 56" fill="none" stroke="#e85727" stroke-width="5"/>
+      <path d="M151 53Q191 34 256 54 218 66 202 79Z" fill="#ffba3a" stroke="none"/>
+      <path d="M162 50 177 46Q186 77 179 79 172 78 162 50ZM188 45H212Q210 86 200 86T188 45ZM238 50 223 46Q214 77 221 79 228 78 238 50Z" fill="#b73737" stroke="none"/>
+      <path d="M152 53Q199 36 248 53" stroke="#ffe582" stroke-width="4.5" fill="none"/>
+      <path d="M95 110Q116 122 119 114 111 102 99 99ZM88 130Q112 141 118 131 110 123 89 119ZM305 110Q284 122 281 114 289 102 301 99ZM312 130Q288 141 282 131 290 123 311 119Z" fill="#b43533" stroke="none"/>
+
+      <!-- Cream mask, whiskers and smile -->
+      <path d="M97 143Q123 157 153 145 185 132 200 113 215 132 247 145 277 157 303 143L295 154 306 157Q279 198 200 203 121 198 94 157L105 154Z" fill="url(#milk)" stroke="none"/>
+      <path d="M134 100Q140 91 151 94M266 100Q260 91 249 94" stroke="#8d352d" stroke-width="6" fill="none"/>
+      <path d="M127 125Q145 103 165 125M235 125Q255 103 273 125" stroke-width="9" fill="none"/>
+      <path d="M118 138Q135 131 152 138 140 150 118 142ZM282 138Q265 131 248 138 260 150 282 142Z" fill="#ff6680" stroke="none"/>
+      <path d="m129 137-3 4m12-4-3 4m136-4 3 4m-12-4 3 4" stroke="#ffb69d" stroke-width="3.3"/>
+      <path d="M168 153Q186 162 200 150 214 162 232 153 223 183 200 185 177 183 168 153Z" fill="#58173f" stroke-width="5.6"/>
+      <path d="M181 173Q198 159 219 173 200 193 181 173Z" fill="#ff6b8e" stroke="none"/>
+      <path d="m176 158 9 1-4 8Z" stroke="none" fill="#fffde0"/>
+      <path d="M200 151V139M159 149Q163 156 174 156M241 149Q237 156 226 156" fill="none" stroke-width="4.8"/>
+      <path d="M187 133Q200 129 213 133 215 138 200 145 185 138 187 133Z" fill="#ff6678" stroke-width="4.9"/>
+      <g fill="#b24b40" stroke="none">
+        <circle cx="146" cy="157" r="2.5"/><circle cx="154" cy="165" r="2.4"/>
+        <circle cx="254" cy="157" r="2.5"/><circle cx="246" cy="165" r="2.4"/>
+      </g>
+      <path d="M113 153 61 145M115 165 74 178M287 153 339 145M285 165 326 178" stroke-width="5"/>
+      <path d="M95 70 92 28Q92 13 105 21M110 173Q124 187 150 194" stroke="#78fff3" stroke-width="3.7" fill="none"/>
+      <path d="M305 70 308 28Q308 13 295 21M290 173Q276 187 250 194" stroke="#ff7adc" stroke-width="3.7" fill="none"/>
+    </g>
+
+    <!-- Paws on the two instruments -->
+    <path fill="url(#tabby)" d="M84 221Q98 196 126 199L151 228 103 246Z"/>
+    <path fill="url(#tabby)" d="M316 221Q302 196 274 199L249 228 297 246Z"/>
+    <path d="M91 214 107 222 116 209 104 205ZM309 214 293 222 284 209 296 205Z" fill="#b53731" stroke="none"/>
+    <use href="#paw" transform="translate(126 235) rotate(12)"/>
+    <use href="#paw" transform="translate(274 232) scale(-1 1) rotate(12)"/>
+  </g>
+</svg>

@@ -301,5 +301,20 @@
       "trail.js": "514cc9b07dedee0d3d763d440a1cf8d3acd4444fda326adcef8dd095e147b9d9",
       "valley.svg": "80c32607837cbb654d44d23abe44421a84cdc30c9efe479ac31000d9e58c8edc"
     }
+  },
+  "neon-paws": {
+    "repository": "https://github.com/FengyanWong/neon-paws",
+    "commit": "38a8faa54c7320d31535c3e06bbc2f5cef07e73d",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "dj.svg": "2a5184e7b79566484103e3535d60121d7e4e03c0f63f5a9d37811bd0336088ea",
+      "game.js": "1550e7f3f19b74ef8e551332c7953f1bef46903aafe7f1c58d13ce431d8cad8a",
+      "index.html": "b0661d3a5056d1ad6093a2d6c88629d6d920993b7cc10d0febe46daf3f98cb9e",
+      "rhythm.js": "b4dedf53eefd9c79bcdd81fc4a735467b642be6a867ba0a6a89c6a93e0e47cbd",
+      "skyline.svg": "b9a329f09d3586184557f2ed448424e3ceae56d8bde333d9f80712dd91d160f5",
+      "style.css": "8d9026ca486dcde3c43c4428246df83c91b945c6c3f00fd59c0a13a165a7d71b",
+      "synth.js": "b539404fa30c7d4bae90c7f0852ba630d341d9898b01d305327e049879f1d147"
+    }
   }
 }

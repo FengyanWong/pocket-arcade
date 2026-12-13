@@ -1,6 +1,12 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'neon-paws', title: 'Neon Paws', category: 'Music', kind: 'Rhythm',
+    description: 'Tap four lanes to the beat of a rooftop cat DJ.',
+    tags: 'synth synthwave three original tracks songs beats dance tabby kitten headphones practice mode timing combos tap 3 4',
+    cover: 'covers/neon-paws.jpg', fresh: true
+  },
+  {
     id: 'summit-snacks', title: 'Summit Snacks', category: 'Strategy', kind: 'Dice strategy',
     description: 'Guide a red panda to the summit in seven days.',
     tags: 'dice roll assign hike hiking forage foraging shelter food mountain climb climbing alpine trails wildlife backpack camping three 3 7',
@@ -22,7 +28,7 @@ const collection = [
     id: 'glowcap-grove', title: 'Glowcap Grove', category: 'Puzzles', kind: 'Path puzzle',
     description: 'Light each mushroom once on the way to the moonflower.',
     tags: 'firefly mushrooms forest glowing trail route draw line grid logic night 18 trails daily',
-    cover: 'covers/glowcap-grove.jpg', fresh: true
+    cover: 'covers/glowcap-grove.jpg'
   },
   {
     id: 'pearl-drift', title: 'Pearl Drift', category: 'Strategy', kind: 'Push your luck',
