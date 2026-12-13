@@ -25,11 +25,11 @@ function walk(dir) {
   });
 }
 
-assert.equal(games.length, 16);
-assert.equal(games[0].id, 'sundown-keys');
+assert.equal(games.length, 17);
+assert.equal(games[0].id, 'summit-snacks');
 assert.deepEqual(games.filter(game => game.fresh), games.slice(0, 4));
 assert.equal(games.filter(game => game.kind === 'Music maker').length, 1);
-assert.equal(games.filter(game => game.cover.startsWith('covers/')).length, 13);
+assert.equal(games.filter(game => game.cover.startsWith('covers/')).length, 14);
 const readme = fs.readFileSync(path.join(__dirname, 'README.md'), 'utf8');
 assert(readme.includes('Download all ' + games.length + ' titles'));
 assert.deepEqual(Array.from(readme.matchAll(/<img [^>]*src="dist\/([^"]+)"/g), match => match[1]),

@@ -285,5 +285,21 @@
       "tape.svg": "c4712b20ef48b09771d79b3b7323ecd7a636122e4ac076e8abb1fd7ad1fceb3c",
       "world.js": "f457ab97070afead92155fedbe8ff785e0935ee6ba0c12f92fc645130aae2b57"
     }
+  },
+  "summit-snacks": {
+    "repository": "https://github.com/FengyanWong/summit-snacks",
+    "commit": "c9b3bf9df48ebbc83cb02944e9b8747f755de681",
+    "bundledFiles": {
+      "assets/DMSans.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+      "assets/Fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "assets/dm-sans-license.txt": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1",
+      "assets/fraunces-license.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+      "game.js": "257730f4f90e568c9d24a683b8b5049dc86a86c7597e642504d47c57ae8ea157",
+      "index.html": "532687ea36ea0d1fe59ae019b879c40a729a15c505ae68a5805731ad2e5e0264",
+      "scout.svg": "8cdf908c0f90e72fb48fc8355d7fefdd45d3a38830e7f85e692634f1e3a74abf",
+      "style.css": "73d44a203a8e3499433d213ce2ab12c6b1fdf144ca6b1d07174355828df802f9",
+      "trail.js": "514cc9b07dedee0d3d763d440a1cf8d3acd4444fda326adcef8dd095e147b9d9",
+      "valley.svg": "80c32607837cbb654d44d23abe44421a84cdc30c9efe479ac31000d9e58c8edc"
+    }
   }
 }

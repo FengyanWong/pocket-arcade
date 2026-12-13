@@ -1,6 +1,12 @@
 // These records also supply the categories and links for the offline catalogue.
 const collection = [
   {
+    id: 'summit-snacks', title: 'Summit Snacks', category: 'Strategy', kind: 'Dice strategy',
+    description: 'Guide a red panda to the summit in seven days.',
+    tags: 'dice roll assign hike hiking forage foraging shelter food mountain climb climbing alpine trails wildlife backpack camping three 3 7',
+    cover: 'covers/summit-snacks.jpg', fresh: true
+  },
+  {
     id: 'sundown-keys', title: 'Sundown Keys', category: 'Arcade', kind: '3D free roam',
     description: 'Walk or drive to find eight hidden tapes. Requires WebGL.',
     tags: 'coastal city exploration open world car driving walking sunset beach pier cassette tapes music radio map collectibles 8',
@@ -22,7 +28,7 @@ const collection = [
     id: 'pearl-drift', title: 'Pearl Drift', category: 'Strategy', kind: 'Push your luck',
     description: 'Dive for treasure. Surface before you meet the same creature twice.',
     tags: 'diving sonar ocean underwater submarine treasure pearls daily sea reef shell crab eel jellyfish risk',
-    cover: 'covers/pearl-drift.jpg', fresh: true
+    cover: 'covers/pearl-drift.jpg'
   },
   {
     id: 'bento-bay', title: 'Bento Bay', category: 'Arcade', kind: 'Time management',
